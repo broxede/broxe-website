@@ -1,0 +1,46 @@
+datei;quell_url;verwendet_auf;alt_text;groesse_bytes;status;hinweis
+bilder/cabin-denmark-wasser-logo.jpg;https://images.prismic.io/broxe-marine/aH5KvEMqNJQqIJme_cabin-water-logo.jpg;/produktion;;3940363;ok;
+bilder/handel-distribution-hero.webp;https://images.prismic.io/broxe-marine/Z_zhfuvxEdbNO__Z_3JGe7L800HZhWmSlB2RJ1RqOhjg.webp;/handel-distribution;;617062;ok;
+bilder/munin-2-0-pro-cta-platzhalter.jpg;https://images.prismic.io/broxe-marine/aYt0190YXLCxVqaz_munin-placeholder.jpg;/munin-2-0-pro|/en/munin-2-0-pro;;1452772;ok;
+bilder/mustang-survival-aviation-rescue.png;https://images.prismic.io/broxe-marine/aS7DB3NYClf9nsBI_Bildschirmfoto2025-12-02um11.44.06.png;/mustang-survival;;7630785;ok;
+bilder/mustang-survival-cta.png;https://images.prismic.io/broxe-marine/aS7FBXNYClf9nsC3_Bildschirmfoto2025-12-02um11.52.44.png;/mustang-survival;;4184627;ok;
+bilder/mustang-survival-parallax.png;https://images.prismic.io/broxe-marine/aS7Ct3NYClf9nsA9_Bildschirmfoto2025-12-02um11.42.32.png;/mustang-survival;;4179241;ok;
+bilder/mustang-survival-sentinel-commercial-maritime.jpg;https://images.prismic.io/broxe-marine/aS7CNHNYClf9nsAl_s25_MS_Sentinel_DigitalAds_Opt2_1200x6282.jpg;/mustang-survival;;712373;ok;
+bilder/mustang-survival-sentinel-tactical-defence.jpg;https://images.prismic.io/broxe-marine/aS7CNHNYClf9nsAm_s25_MS_Sentinel_DigitalAds_Opt4_1200x6282.jpg;/mustang-survival;;708272;ok;
+bilder/mustang-survival-vertriebspartner.png;https://images.prismic.io/broxe-marine/aS7Ej3NYClf9nsCa_Bildschirmfoto2025-12-02um11.50.50.png;/mustang-survival;;3915510;ok;
+bilder/produktion-eigenfertigung.jpg;https://images.prismic.io/broxe-marine/aH5LIEMqNJQqIJm0__DSF7604.jpg;/produktion;;574395;ok;
+bilder/produktion-entwicklung-design.webp;https://images.prismic.io/broxe-marine/Z_fJW-vxEdbNO2iE_eco_ph_max_ranchi_39.webp;/produktion|/uber-uns;;681726;ok;
+bilder/produktion-hero.jpg;https://images.prismic.io/broxe-marine/aH5K7kMqNJQqIJmv_IMG_8674.jpg;/produktion;;1181063;ok;
+bilder/produktion-schleifarbeiten.avif;https://images.prismic.io/broxe-marine/Z_zzyOvxEdbNPAcH_Z4UELJbqstJ99YDX_male-person-focused-working-with-a-hand-sander-2023-11-27-05-28-24-utc.avif;/produktion;;870741;ok;
+bilder/produktion-warum-broxe-ecoworks-bootsreiniger.webp;https://images.prismic.io/broxe-marine/Z_fJKevxEdbNO2h7_eco-works-boats-cleaner.webp;/produktion;;317378;ok;
+bilder/segelboot-am-wind.jpg;https://images.prismic.io/broxe-marine/aH5K4EMqNJQqIJmu__DSF7456.jpg;/|/produktion|/en;;15718588;ok;
+bilder/segelyacht-redcharlie-unsplash.jpg;https://images.prismic.io/broxe-marine/Z_zwQuvxEdbNPAWc_redcharlie-redcharlie1-h2_OMqGcAHU-unsplash-2048x1239.jpg;/|/handel-distribution|/uber-uns|/en;;242774;ok;
+bilder/soop-produkt.png;https://images.prismic.io/broxe-marine/aOfKwp5xUNkB1yt4_soop-prod-backed.png;/soop;;569504;ok;
+bilder/wasser.jpg;https://images.prismic.io/broxe-marine/aH49Y0MqNJQqIJbe_wasser-5von5-.jpg;/produktion|/soop;;9032723;ok;
+icons/apple-touch-icon.png;https://broxe.de/apple-touch-icon.png;/|/impressum|/datenschutz|/produktion|/handel-distribution|/uber-uns|/mustang-survival|/munin-2-0-pro|/soop|/en|/en/munin-2-0-pro;;10410;ok;link rel=icon / apple-touch-icon im <head> aller Seiten
+icons/css-icon-pfeil-abbiegen.svg;https://broxe.de/_nuxt/entry.8yKLUFUb.css;/|/impressum|/datenschutz|/produktion|/handel-distribution|/uber-uns|/mustang-survival|/munin-2-0-pro|/soop|/en|/en/munin-2-0-pro;;554;ok;als data:-URI in CSS eingebettet (url()), extrahiert
+icons/css-icon-pfeil-diagonal.svg;https://broxe.de/_nuxt/default.rwauAmbG.css;/|/impressum|/datenschutz|/produktion|/handel-distribution|/uber-uns|/mustang-survival|/munin-2-0-pro|/soop|/en|/en/munin-2-0-pro;;272;ok;als data:-URI in CSS eingebettet (url()), extrahiert
+icons/css-icon-pfeil-rechts.svg;https://broxe.de/_nuxt/CallToAction.CmibCW-2.css;/|/produktion|/handel-distribution|/uber-uns|/mustang-survival|/munin-2-0-pro|/soop|/en|/en/munin-2-0-pro;;318;ok;als data:-URI in CSS eingebettet (url()), extrahiert
+icons/favicon.ico;https://broxe.de/favicon.ico;/|/impressum|/datenschutz|/produktion|/handel-distribution|/uber-uns|/mustang-survival|/munin-2-0-pro|/soop|/en|/en/munin-2-0-pro;;15406;ok;link rel=icon / apple-touch-icon im <head> aller Seiten
+icons/icon-globus.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/Z_zyHOvxEdbNPAZU_2959741_internet_blobal_globe_icon.svg;/handel-distribution;;845;ok;
+icons/icon-paket.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/Z_zyKuvxEdbNPAZd_9025861_package_box_icon.svg;/handel-distribution;;833;ok;
+icons/icon-werkzeug.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/Z_zyI-vxEdbNPAZZ_8666764_tool_tools_icon.svg;/handel-distribution;;402;ok;
+logos/logo-broxe-marine.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/Z_ehzevxEdbNO11g_Broxe_Logo_Marine.svg;/|/impressum|/datenschutz|/produktion|/handel-distribution|/uber-uns|/mustang-survival|/munin-2-0-pro|/soop|/en|/en/munin-2-0-pro;;10203;ok;Logo im Kopfbereich aller Seiten
+logos/logo-cabin-denmark-bildmarke-wortmarke-slogan-blau.png;https://images.prismic.io/broxe-marine/aH5JzEMqNJQqIJlb_Bildmarke%2BWortmarke%2BSlogan_blau.png;/|/en;;61995;ok;
+logos/logo-cabin-denmark.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/Z_zY0-vxEdbNO_0C_Z4UCh5bqstJ99YCf_cabindenmark.svg;/|/handel-distribution|/en;Cabin Denmark;7853;ok;
+logos/logo-ecoworks-marine-blau.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/Z_zZUOvxEdbNO_0Y_ecoworks-logo-blue.svg;/|/handel-distribution|/en;EcoWorks Marine;7915;ok;
+logos/logo-gmm.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/aMGQVmGNHVfTO_vM_gmm-logo.svg;/|/en;;1091;ok;
+logos/logo-msm-powersailwinch.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/aMGMlGGNHVfTO_r2_msm.svg;/|/en;;4638;ok;
+logos/logo-mustang-survival-schwarz.png;https://images.prismic.io/broxe-marine/8aTZ2rRthb4wppYu_MUSTANGSURVIVALLOGO_BLACK_RGB21APRIL2022.png;/;;14192;ok;
+logos/logo-mustang-survival.png;https://images.prismic.io/broxe-marine/aH5HP0MqNJQqIJkH_mustangsurvival.png;/|/handel-distribution|/en;Mustang Survival;48870;ok;
+logos/logo-odinsguard.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/aYt6Nt0YXLCxVqc0_odinsguard.svg;/|/en;;942;ok;
+logos/logo-soop-schwarz.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/aH4-uEMqNJQqIJcy_soop-logo-black.svg;/|/handel-distribution|/soop|/en;Soop;179782;ok;
+logos/logo-soop.svg;https://broxe-marine.cdn.prismic.io/broxe-marine/aH4-t0MqNJQqIJcw_soop-logo-2.svg;/|/handel-distribution|/soop|/en;Soop;33287;ok;
+logos/logo-tikal-marine.png;https://images.prismic.io/broxe-marine/aH5HxUMqNJQqIJkY_Tikal_Marine_Logo.png;/|/handel-distribution|/en;Tikal Marine Systems;83676;ok;
+videos/munin-2-0-pro.mp4;https://broxe-marine.cdn.prismic.io/broxe-marine/aYt4D90YXLCxVqcF_output_progressive_62936c43-0ce0-4bb8-9ae1-654b6e2ce977.mp4;/munin-2-0-pro;;512895;ok;identisch mit zweiter Munin-Video-URL (gleiche Bytes), nur einmal gespeichert
+videos/munin-2-0-pro.mp4;https://broxe-marine.cdn.prismic.io/broxe-marine/aYt4HN0YXLCxVqcI_output_progressive_62936c43-0ce0-4bb8-9ae1-654b6e2ce977.mp4;/munin-2-0-pro|/en/munin-2-0-pro;;512895;ok;identisch mit zweiter Munin-Video-URL (gleiche Bytes), nur einmal gespeichert
+videos/mustang-survival-hintergrund.mp4;https://broxe-marine.cdn.prismic.io/broxe-marine/aS7Bm3NYClf9nr_y_website-mustang-survival-background.mp4;/mustang-survival;;12867781;ok;
+videos/mustang-survival-marine.mp4;https://broxe-marine.cdn.prismic.io/broxe-marine/aS7Ge3NYClf9nsD9_mustang-survival-marine.mp4;/mustang-survival;;38800399;ok;
+videos/startseite-hero-cabin-kurzvideo.mp4;https://broxe-marine.cdn.prismic.io/broxe-marine/aH5PC0MqNJQqIJpQ_cabin-short-video.mp4;/|/en;;4854433;ok;"im Browser vorab nicht ladbar; per curl erfolgreich geladen"
+;https://broxe.de/undefined;/handel-distribution|/mustang-survival;;;fehlt;CSS url(undefined) im Seitenquelltext: fehlerhafte Hintergrundbild-Referenz, keine Datei vorhanden
+;(kein src);/soop;;;fehlt;leeres Medienelement (img ohne src) im Media-Block der Soop-Seite

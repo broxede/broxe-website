@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 173.3 35.2">
+  <!-- Generator: Adobe Illustrator 30.2.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 105)  -->
+  <defs>
+    <style>
+      .st0 {
+        font-family: Inter-Light, Inter;
+        font-size: 20px;
+        font-weight: 300;
+      }
+
+      .st0, .st1 {
+        isolation: isolate;
+      }
+
+      .st2 {
+        fill: none;
+        stroke: #2563eb;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="Ebene_1-2">
+    <path class="st2" d="M16,1.1l15,7v12c0,8-15,14-15,14,0,0-15-6-15-14v-12L16,1.1Z"/>
+    <path class="st2" d="M16,11.1l5,5-5,5-5-5,5-5Z"/>
+    <path class="st2" d="M10,15.1l-2-2M22,15.1l2-2M16,22.1v2"/>
+    <g class="st1">
+      <g class="st1">
+        <text class="st0" transform="translate(41 21.1)"><tspan x="0" y="0">ODINSGUARD</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+# Alte URLs von https://broxe.de (Stand 08.12.2026)
+# Grundlage für Weiterleitungen (301) beim Neubau. Eine URL je Zeile, Kommentare mit #.
+
+# --- Seiten mit eigenem Inhalt (DE) ---
+https://broxe.de/
+https://broxe.de/impressum
+https://broxe.de/datenschutz
+https://broxe.de/produktion
+https://broxe.de/handel-distribution
+https://broxe.de/uber-uns
+https://broxe.de/mustang-survival
+https://broxe.de/munin-2-0-pro
+https://broxe.de/soop
+
+# --- Seiten mit eigenem Inhalt (EN) ---
+https://broxe.de/en
+https://broxe.de/en/munin-2-0-pro
+
+# --- EN-URLs ohne eigenen Inhalt ---
+# Liefern HTTP 200, zeigen aber nur die deutsche Startseite als Fallback
+# (Titel "Maritime Technik – Made in Germany", byte-identisch mit /).
+# /en/datenschutz, /en/handel-distribution, /en/impressum, /en/produktion, /en/uber-uns stehen in der EN-Sitemap.
+# https://broxe.de/en/datenschutz
+# https://broxe.de/en/handel-distribution
+# https://broxe.de/en/impressum
+# https://broxe.de/en/produktion
+# https://broxe.de/en/uber-uns
+# https://broxe.de/en/mustang-survival   (nicht in der Sitemap)
+# https://broxe.de/en/soop               (nicht in der Sitemap)
+
+# --- Anker-Links aus der Navigation (Startseite) ---
+# https://broxe.de/#products   (Menüpunkt "Produkte", Abschnitt "Unsere Markenwelten")
+# https://broxe.de/#partners   (Menüpunkt "Partner", Logo-Laufband auf der Startseite)
+
+# --- Sitemaps und robots ---
+# https://broxe.de/robots.txt          (verweist auf /sitemap_index.xml)
+# https://broxe.de/sitemap_index.xml
+# https://broxe.de/sitemap.xml
+# https://broxe.de/__sitemap__/de-de.xml
+# https://broxe.de/__sitemap__/en-us.xml   (enthält /en selbst nicht)

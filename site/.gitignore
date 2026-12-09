@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.astro/
+# werden beim Build aus ../assets kopiert (scripts/sync-assets.mjs)
+src/assets/
+public/videos/
+public/favicon.ico
+public/apple-touch-icon.png

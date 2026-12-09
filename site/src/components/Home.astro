@@ -1,0 +1,119 @@
+---
+// Startseite (DE und EN teilen sich den Aufbau; Texte kommen aus den Seiten)
+import Hero from './Hero.astro';
+import Pic from './Pic.astro';
+import Cta from './Cta.astro';
+import { img, url, CONTACT } from '../lib/site';
+
+export interface Brand {
+  logo: string;
+  logoHref?: string;
+  name: string;
+  text: string;
+  link?: { label: string; href: string };
+}
+interface Props {
+  t: {
+    eyebrow: string;
+    h1: string;
+    lead: string;
+    services: { title: string; text: string; link?: { label: string; href: string } }[];
+    brandsEyebrow: string;
+    brandsTitle: string;
+    brandsText: string;
+    inquiries: string;
+    brands: Brand[];
+    whyEyebrow: string;
+    whyTitle: string;
+    why: string[];
+    whyLink?: { label: string; href: string };
+    partnersLabel: string;
+    soopText: string;
+    soopLink?: { label: string; href: string };
+    ctaEyebrow: string;
+    ctaTitle: string;
+    ctaText: string;
+  };
+}
+const { t } = Astro.props;
+const partnerLogos = [
+  ['logos/logo-cabin-denmark.svg', 'Cabin Denmark'],
+  ['logos/logo-ecoworks-marine-blau.svg', 'EcoWorks Marine'],
+  ['logos/logo-soop.svg', 'Soop'],
+  ['logos/logo-mustang-survival.png', 'Mustang Survival'],
+  ['logos/logo-tikal-marine.png', 'Tikal Marine Systems'],
+] as const;
+---
+<Hero eyebrow={t.eyebrow} title={t.h1} lead={t.lead} video="/videos/startseite-hero-cabin-kurzvideo.mp4" />
+
+<section class="section">
+  <div class="container grid grid-3">
+    {t.services.map((s, i) => (
+      <article class="card">
+        <h2 style="font-size:1.5rem">{s.title}</h2>
+        <p>{s.text}</p>
+        {s.link && (
+          <a class:list={[i === 2 ? 'btn btn-small' : 'link-arrow']} style={i === 2 ? 'align-self:flex-start;margin-top:auto' : undefined} href={url(s.link.href)}>{s.link.label}</a>
+        )}
+      </article>
+    ))}
+  </div>
+</section>
+
+<section class="section section-tint" id="products">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">{t.brandsEyebrow}</p>
+      <h2>{t.brandsTitle}</h2>
+      <p class="lead">{t.brandsText}</p>
+      <p><strong>{t.inquiries}</strong><br /><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></p>
+    </div>
+    <div class="grid grid-3">
+      {t.brands.map((b) => (
+        <article class="card brand-card">
+          <div class="brand-logo">
+            {b.logoHref
+              ? <a href={url(b.logoHref)} aria-label={b.name}><Pic src={img(b.logo)} alt={b.name} sizes="220px" /></a>
+              : <Pic src={img(b.logo)} alt={b.name} sizes="220px" />}
+          </div>
+          <h3>{b.name}</h3>
+          <p set:html={b.text} />
+          {b.link && <a class="link-arrow" href={url(b.link.href)}>{b.link.label}</a>}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">{t.whyEyebrow}</p>
+      <h2>{t.whyTitle}</h2>
+      <ul class="checklist">
+        {t.why.map((w) => <li>{w}</li>)}
+      </ul>
+      {t.whyLink && <p style="margin-top:2rem"><a class="btn btn-ghost" href={url(t.whyLink.href)}>{t.whyLink.label}</a></p>}
+    </div>
+    <Pic src={img('bilder/segelyacht-redcharlie-unsplash.jpg')} />
+  </div>
+</section>
+
+<section class="section section-sea" id="partners">
+  <div class="container">
+    <h2 class="sr-only">{t.partnersLabel}</h2>
+    <ul class="logo-wall">
+      {partnerLogos.map(([src, alt]) => <li><Pic src={img(src)} alt={alt} sizes="200px" /></li>)}
+    </ul>
+    <div class="split" style="margin-top:4rem">
+      <Pic src={img('bilder/segelboot-am-wind.jpg')} />
+      <div>
+        <h3 style="font-size:1.8rem">Soop</h3>
+        <p class="lead">{t.soopText}</p>
+        {t.soopLink && <a class="link-arrow" href={url(t.soopLink.href)}>{t.soopLink.label}</a>}
+      </div>
+    </div>
+  </div>
+</section>
+
+<Cta eyebrow={t.ctaEyebrow} title={t.ctaTitle} href={`mailto:${CONTACT.email}`} text={t.ctaText} image={img('bilder/wasser.jpg')} />

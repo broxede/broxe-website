@@ -1,0 +1,16 @@
+---
+interface Props {
+  label: string;
+  items: { title: string; text: string }[];
+}
+const { label, items } = Astro.props;
+---
+<ol class="steps">
+  {items.map((s, i) => (
+    <li>
+      <p class="step-num"><span>{i + 1}</span> {label}</p>
+      <h3>{s.title}</h3>
+      <p>{s.text}</p>
+    </li>
+  ))}
+</ol>

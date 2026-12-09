@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Pic from '../components/Pic.astro';
+import Cta from '../components/Cta.astro';
+import Steps from '../components/Steps.astro';
+import { img, url, CONTACT } from '../lib/site';
+// Texte 1:1 aus content/produktion.md
+---
+<Base title="Produktion" lang="de">
+  <Hero
+    eyebrow="Qualität trifft maritimes Engineering"
+    title="Produktion für Yachten und maritime Systeme"
+    lead="Zwei starke Säulen: Eigene Marken mit Innovationsgeist & zuverlässige OEM-Fertigung für maritime Anwendungen."
+    image={img('bilder/produktion-hero.jpg')}
+    small
+  />
+
+  <section class="section">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">Eigenmarken</p>
+        <h2>Produktion mit Leidenschaft – unsere Eigenmarken</h2>
+        <p class="lead">Als Hersteller mit maritimer DNA entwickeln und fertigen wir Premium-Komponenten für Yachten. Unsere Produkte entstehen in enger Zusammenarbeit mit führenden Werften und Designern – technisch präzise, ästhetisch durchdacht, verlässlich im Einsatz.</p>
+      </div>
+      <Pic src={img('bilder/produktion-eigenfertigung.jpg')} />
+    </div>
+  </section>
+
+  <section class="section section-tint" style="padding-top:0;background:linear-gradient(#fff 0 25%, var(--sand) 25%)">
+    <div class="container grid grid-3">
+      <article class="card">
+        <div class="card-media"><a href="https://cabindenmark.com/" aria-label="CABIN DENMARK entdecken"><Pic src={img('bilder/cabin-denmark-wasser-logo.jpg')} sizes="(min-width: 1000px) 33vw, 100vw" /></a></div>
+        <h3>CABIN DENMARK</h3>
+        <p>Lichtsysteme für qualitative Yachten – entwickelt mit höchstem Anspruch an Funktion, Design und Fertigungsqualität. Für Neubauten, Refit-Projekte und OEM.</p>
+        <a class="link-arrow" href="https://cabindenmark.com/">CABIN DENMARK entdecken</a>
+      </article>
+      <article class="card">
+        <div class="card-media"><Pic src={img('bilder/produktion-entwicklung-design.webp')} sizes="(min-width: 1000px) 33vw, 100vw" /></div>
+        <h3>Entwicklung &amp; Design</h3>
+        <p>Von der Idee bis zur Serienreife – unsere interdisziplinären Teams entwickeln marktgerechte Produkte mit innovativer Technik und maritimer Robustheit.</p>
+      </article>
+      <article class="card">
+        <div class="card-media"><a href={url('/soop')} aria-label="Soop – Mehr erfahren"><Pic src={img('bilder/segelboot-am-wind.jpg')} sizes="(min-width: 1000px) 33vw, 100vw" /></a></div>
+        <h3>Soop</h3>
+        <p>SOOP ist eine Helmholtz-Plattform für innovative, globale Meeresbeobachtung, die Klima- und Ozeandaten sammelt und Akteure aus Wissenschaft, Wirtschaft und Gesellschaft vernetzt.</p>
+        <a class="link-arrow" href={url('/soop')}>Mehr erfahren</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="cta-media" aria-hidden="true"><Pic src={img('bilder/wasser.jpg')} sizes="100vw" /></div>
+    <div class="container cta-inner"><h2 style="color:#fff;margin:0">Maritime Produkte. Made in Germany.</h2></div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>OEM-Fertigung &amp; Auftragsproduktion</h2>
+        <p class="lead">Ob Leuchten, Steuerungseinheiten, Kabelsysteme oder komplexe Module – wir übernehmen die Entwicklung, Prototypenfertigung und Serienproduktion von Komponenten für maritime Anwendungen. Broxe steht für technische Exzellenz, zertifizierte Qualität und partnerschaftliche Zusammenarbeit.</p>
+      </div>
+      <h2 style="font-size:1.5rem;margin-top:1rem">So läuft eine OEM-Auftragsproduktion ab</h2>
+      <Steps
+        label="Schritt"
+        items={[
+          { title: 'Idee & Anfrage', text: 'Sie schildern Ihr Vorhaben oder senden Spezifikationen.' },
+          { title: 'Beratung & Konzept', text: 'Wir prüfen Machbarkeit und entwickeln eine Lösung.' },
+          { title: 'Prototyping', text: 'Entwicklung erster Funktionsmuster für Tests und Freigaben.' },
+          { title: 'Fertigung', text: 'Serienproduktion in geprüfter Qualität.' },
+          { title: 'Logistik & Support', text: 'Auf Wunsch mit Lagerhaltung und Nachlieferung.' },
+        ]}
+      />
+    </div>
+  </section>
+
+  <section class="section section-tint">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">Erfahrung &amp; Qualität</p>
+        <h2>Warum Broxe als Produktionspartner?</h2>
+        <ul class="checklist">
+          <li>Zertifizierte Qualität „Made in Germany“</li>
+          <li>Erfahrung in maritimer Technik &amp; Yachtbau</li>
+          <li>Schnelle Prototypenentwicklung</li>
+          <li>Flexibilität von Kleinserie bis Großauftrag</li>
+          <li>Hoher Design- &amp; Technikanspruch</li>
+        </ul>
+      </div>
+      <div class="grid grid-2" style="grid-template-columns:1fr 1fr">
+        <Pic src={img('bilder/produktion-warum-broxe-ecoworks-bootsreiniger.webp')} sizes="(min-width: 1000px) 25vw, 50vw" />
+        <Pic src={img('bilder/produktion-schleifarbeiten.avif')} sizes="(min-width: 1000px) 25vw, 50vw" />
+      </div>
+    </div>
+  </section>
+
+  <Cta
+    eyebrow="Jetzt Projekt anfragen"
+    title="Starten Sie Ihr Projekt mit Broxe"
+    href={`mailto:${CONTACT.email}`}
+    text="Sie planen ein Produkt oder suchen einen Produktionspartner mit maritimer Expertise? Wir beraten Sie persönlich und entwickeln gemeinsam die passende Lösung."
+  />
+</Base>

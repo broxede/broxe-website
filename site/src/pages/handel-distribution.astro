@@ -1,0 +1,100 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Pic from '../components/Pic.astro';
+import Cta from '../components/Cta.astro';
+import { img, CONTACT } from '../lib/site';
+// Texte 1:1 aus content/handel-distribution.md
+const leistungen = [
+  { icon: 'icons/icon-globus.svg', title: 'Import & Logistik', text: 'Effizienter Warenimport aus Skandinavien, Großbritannien und den USA mit Zollabwicklung und Wareneingangsprüfung.' },
+  { icon: 'icons/icon-werkzeug.svg', title: 'Technische Beratung', text: 'Wir kennen die Bedürfnisse von Werften und Fachhändlern – und übersetzen Produktstärken in echte Verkaufsargumente.' },
+  { icon: 'icons/icon-paket.svg', title: 'Lager & Distribution', text: 'Zentrale Lagerhaltung und schnelle Auslieferung durch unsere Sales-Unit BMMS in Deutschland.' },
+];
+const gruppen = [
+  { title: 'Nachhaltige Reinigungsmittel', text: 'Umweltfreundlich, biologisch abbaubar, effektiv – für verantwortungsbewusste Bootsreinigung.' },
+  { title: 'Lichtsysteme & Technik', text: 'LED-Beleuchtung, Navigationslichter, Speziallösungen für Refit & Neubau.' },
+  { title: 'Segelbekleidung & Rettung', text: 'Funktional, sicher, langlebig – von Segeljacken bis Flotation.' },
+  { title: 'Refit- & Spezialprodukte', text: 'Zubehör für technische Aufrüstung und werftnahe Anwendungen.' },
+];
+const logos = [
+  ['logos/logo-cabin-denmark.svg', 'Cabin Denmark'],
+  ['logos/logo-soop.svg', 'Soop'],
+  ['logos/logo-ecoworks-marine-blau.svg', 'EcoWorks Marine'],
+  ['logos/logo-mustang-survival.png', 'Mustang Survival'],
+  ['logos/logo-tikal-marine.png', 'Tikal Marine Systems'],
+] as const;
+---
+<Base title="Handel & Distribution maritimer Marken" lang="de">
+  <Hero
+    title="Internationale Marken. Starker Vertrieb in Europa."
+    lead="Broxe bringt maritimes Equipment aus aller Welt auf den europäischen Markt – mit Erfahrung, Netzwerk und technischer Beratung."
+    image={img('bilder/handel-distribution-hero.webp')}
+    cta={{ label: 'Vertriebspartner werden', href: `mailto:${CONTACT.email}` }}
+    small
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Import, Beratung und Distribution – alles aus einer Hand</h2>
+        <p class="lead">Als erfahrener Vertriebspartner für maritimes Zubehör bringen wir internationale Marken erfolgreich in den europäischen Markt. Von der technischen Beratung über Import-Logistik bis zur Lagerhaltung: Broxe bietet Herstellern einen kompletten Marktzugang – effizient, fachlich versiert und mit Fokus auf maritimen Bedarf.</p>
+      </div>
+      <h2 style="font-size:1.5rem">Unsere Leistungen im Handel</h2>
+      <div class="grid grid-3">
+        {leistungen.map((l) => (
+          <article class="card">
+            <img class="card-icon" src={img(l.icon).src} width="48" height="48" alt="" loading="lazy" />
+            <h3>{l.title}</h3>
+            <p>{l.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">BMMS</p>
+        <h2>Brockhausen Marinevertrieb (BMMS) – Unsere Sales-Unit</h2>
+        <p>Mit BMMS setzen wir auf starke Vertriebsstrukturen, enge Fachhandelskontakte und fundiertes Produkt-Know-how. Gemeinsam bringen wir Produkte effizient zu Werften, Ausrüstern und Fachhändlern in Europa.</p>
+        <p><a class="link-arrow" href="https://marinevertrieb.de/">Mehr zu BMMS erfahren</a></p>
+      </div>
+      <Pic src={img('bilder/segelyacht-redcharlie-unsplash.jpg')} />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Typische Produktgruppen im Sortiment</h2>
+      <div class="grid grid-4" style="margin-top:2rem">
+        {gruppen.map((g) => (
+          <article class="card">
+            <h3>{g.title}</h3>
+            <p>{g.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-sea">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Maritime Marken. Nachhaltig vertrieben.</p>
+        <h2>Marken, die uns vertrauen</h2>
+      </div>
+      <ul class="logo-wall">
+        {logos.map(([src, alt]) => <li><Pic src={img(src)} alt={alt} sizes="200px" /></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <Cta
+    eyebrow="Anfrage Vertrieb"
+    title="Sie wollen den europäischen Markt erobern?"
+    href={`mailto:${CONTACT.email}`}
+    text="Wir bringen Ihr Produkt an Bord – mit maritimer Expertise und bewährten Vertriebswegen in Deutschland und der EU. Lassen Sie uns über Ihr Vorhaben sprechen."
+    image={img('bilder/segelyacht-redcharlie-unsplash.jpg')}
+  />
+</Base>

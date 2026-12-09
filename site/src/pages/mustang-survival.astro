@@ -1,0 +1,130 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Pic from '../components/Pic.astro';
+import Cta from '../components/Cta.astro';
+import Steps from '../components/Steps.astro';
+import { img, url, CONTACT } from '../lib/site';
+// Texte 1:1 aus content/mustang-survival.md (broxe@broxe.de -> info@broxe.de)
+const loesungen = [
+  { img: 'bilder/mustang-survival-sentinel-tactical-defence.jpg', title: 'Tactical & Defence Solutions', items: ['Sentinel™ Tactical Dry Suits', 'RATIS™ SOF Life Preserver Units', 'MASS-zertifizierte Anzüge', 'GORE-TEX® PYRAD® Technologie'] },
+  { img: 'bilder/mustang-survival-aviation-rescue.png', title: 'Aviation & Rescue Systems', items: ['Air-Crew Survival Gear', 'Feuerresistente, NATO-konforme Systeme', 'Speziallösungen für SAR & Naval Aviation'] },
+  { img: 'bilder/mustang-survival-sentinel-commercial-maritime.jpg', title: 'Commercial & Government Maritime', items: ['USCG-zertifizierte Work Vests', 'Industrial Immersion Suits', 'SOLAS Approved Equipment'] },
+];
+const fakten = [
+  { title: 'Warum Mustang Survival?', items: ['Field-proven seit 1967', 'Berry & TAA compliant', 'Forschung & Testung im Mustang Waterlife Lab'] },
+  { title: 'Schlüsseltechnologien', items: ['Rapid Repair Technology™', 'Mobility Based Sizing™', 'Integrated Hypothermia Protection'] },
+  { title: 'Zertifizierungen', items: ['SOLAS, IMO, USCG', 'NATO/NSN-L gelistet', 'Industrie- und Behördennormen'] },
+  { title: 'Anwendungsfelder', items: ['Marine, Spezialeinheiten', 'Polizei & Grenzschutz', 'Offshore & Werften', 'BOS & SAR-Organisationen'] },
+  { title: 'Einsatzfelder & Zielgruppen:', items: ['Verteidigung & Marine', 'Küstenwache & SAR', 'Polizei, Feuerwehr, THW', 'Offshore-Wind, Hafenlogistik, Industrie'] },
+];
+---
+<Base title="Mustang Survival" lang="de">
+  <Hero
+    eyebrow="Made for Missions - Mustang Survival & Broxe"
+    title="Professionelle Maritime Schutz- &amp; Rettungssysteme"
+    lead="Sicherheit, Präzision und Vertrauen für maritime Profis, Einsatzkräfte und industrielle Betreiber."
+    video="/videos/mustang-survival-hintergrund.mp4"
+    cta={{ label: 'Katalog anfordern', href: `mailto:${CONTACT.email}` }}
+  />
+
+  <section class="section" style="padding-bottom:0">
+    <div class="container features">
+      <div><h2>Mission-ready Equipment</h2><p>Defence, Government &amp; Commercial Marine</p></div>
+      <div><h2>Zertifiziert</h2><p>nach NATO/NSN, SOLAS, IMO &amp; USCG</p></div>
+      <div><h2>Offizieller Vertriebspartner</h2><p>von Mustang Survival</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-3">
+      <article>
+        <h2 style="font-size:1.5rem">Mustang Survival</h2>
+        <p>Seit fast <strong>60 Jahren</strong> führend in maritimer Schutz- und Sicherheitstechnologie für Militär, Behörden und kommerzielle Betreiber. Produkte werden in <strong>Nordamerika</strong> gefertigt, getestet und validiert.</p>
+      </article>
+      <article>
+        <h2 style="font-size:1.5rem">Mission-Fokus</h2>
+        <p>Taktische Trockenanzüge, Rettungswesten, Flotationssysteme, Aviation-Rescue-Lösungen – entwickelt für extreme Bedingungen.</p>
+      </article>
+      <article>
+        <h2 style="font-size:1.5rem">Einsatzvalidiert</h2>
+        <p>Über 30 Jahre Co-Entwicklung mit U.S. Navy &amp; Coast Guard.</p>
+        <p>Technologien basierend auf realen Einsatzszenarien weltweit.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="cta-media" aria-hidden="true"><Pic src={img('bilder/mustang-survival-parallax.png')} sizes="100vw" /></div>
+    <div class="container cta-inner"><h2 style="color:#fff;margin:0">Protecting those who protect us.</h2></div>
+  </section>
+
+  <section class="section section-tint">
+    <div class="container grid grid-3">
+      {loesungen.map((l) => (
+        <article class="card">
+          <div class="card-media"><Pic src={img(l.img)} sizes="(min-width: 1000px) 33vw, 100vw" /></div>
+          <h3>{l.title}</h3>
+          <ul class="checklist">{l.items.map((i) => <li>{i}</li>)}</ul>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="media-frame" style="margin-bottom:3.5rem">
+        <video controls loop playsinline preload="metadata" src={url('/videos/mustang-survival-marine.mp4')}></video>
+      </div>
+      <div class="grid grid-3">
+        {fakten.map((f) => (
+          <article class="card">
+            <h3>{f.title}</h3>
+            <ul class="checklist">{f.items.map((i) => <li>{i}</li>)}</ul>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint">
+    <div class="container">
+      <Steps
+        label="Schritt"
+        items={[
+          { title: 'Analyse & Beratung', text: 'Bedarfsermittlung für Flotten, Behörden & industrielle Betreiber.' },
+          { title: 'Produktauswahl & Systemintegration', text: 'Empfehlungen basierend auf Einsatzprofil, Zertifizierungen und Risikoanalyse.' },
+          { title: 'Schulung & Support', text: 'Einweisung, Training und After-Sales-Service über Broxe & Partnernetzwerk.' },
+        ]}
+      />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <p class="eyebrow">Marine, Behörden, Offshore-Betreiber und Industrie</p>
+      <h2>Sicherheits- und Rettungssysteme auf See</h2>
+      <p class="lead">Mustang Survival ist seit sechs Jahrzehnten führend in der Entwicklung taktischer, industrieller und behördlicher Sicherheits- und Rettungssysteme auf See. Die Produkte werden in <strong>Kanada, den USA und UK</strong> gefertigt und erfüllen höchste Anforderungen an Robustheit, Ergonomie, Zertifizierung und Mission-Readiness.</p>
+      <p class="lead">Broxe unterstützt europäische Kunden – Marine, Behörden, Offshore-Betreiber und Industrie – bei Auswahl, Integration und operativer Anwendung dieser Systeme.</p>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">Offizieller Vertriebspartner</p>
+        <h2>Broxe ist offizieller Vertriebspartner für Mustang Survival Defence &amp; Professional Gear.</h2>
+        <p>Wir verbinden technisches Know-how, Zertifizierungsverständnis und operative Erfahrung zur Integration in bestehende Flotten- und Einsatzkonzepte.</p>
+      </div>
+      <Pic src={img('bilder/mustang-survival-vertriebspartner.png')} />
+    </div>
+  </section>
+
+  <Cta
+    eyebrow="Katalog anfordern"
+    title="Bereit für die Mission?"
+    href={`mailto:${CONTACT.email}`}
+    text="Fordern Sie jetzt den Mustang Survival Katalog 2025/26 an oder lassen Sie sich direkt beraten."
+    image={img('bilder/mustang-survival-cta.png')}
+  />
+</Base>

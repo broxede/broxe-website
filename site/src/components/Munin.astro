@@ -1,0 +1,87 @@
+---
+// MUNIN 2.0 PRO (DE und EN teilen sich den Aufbau)
+import Hero from './Hero.astro';
+import Pic from './Pic.astro';
+import Cta from './Cta.astro';
+import Steps from './Steps.astro';
+import { img, url, CONTACT } from '../lib/site';
+
+interface Group { eyebrow: string; title: string; items: string[] }
+interface Props {
+  t: {
+    eyebrow: string; h1: string; lead: string;
+    facts: { title: string; text: string }[];
+    claim: string;
+    groups: Group[];
+    compliance: Group;
+    stepLabel: string;
+    steps: { title: string; text: string }[];
+    overviewEyebrow: string; overviewTitle: string; overviewText: string;
+    distEyebrow: string; distTitle: string; distText: string;
+    ctaEyebrow: string; ctaTitle: string; ctaText: string;
+  };
+}
+const { t } = Astro.props;
+---
+<Hero eyebrow={t.eyebrow} title={t.h1} lead={t.lead} video="/videos/munin-2-0-pro.mp4" />
+
+<section class="section" style="padding-bottom:0">
+  <div class="container features">
+    {t.facts.map((f) => <div><h2>{f.title}</h2><p>{f.text}</p></div>)}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 style="text-align:center;margin-bottom:3.5rem">{t.claim}</h2>
+    <div class="grid grid-2">
+      {t.groups.map((g) => (
+        <article class="card">
+          <p class="eyebrow">{g.eyebrow}</p>
+          <h2 style="font-size:1.45rem">{g.title}</h2>
+          <ul class="checklist">{g.items.map((i) => <li><h3 style="font-size:1rem;font-weight:550;margin:0;color:var(--ink)">{i}</h3></li>)}</ul>
+        </article>
+      ))}
+      <article class="card section-sea" style="background:var(--sea)">
+        <p class="eyebrow">{t.compliance.eyebrow}</p>
+        <h2 style="font-size:1.45rem">{t.compliance.title}</h2>
+        {t.compliance.items.map((i) => <p style="margin:.2rem 0;font-weight:600">{i}</p>)}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container">
+    <Steps label={t.stepLabel} items={t.steps} />
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">{t.overviewEyebrow}</p>
+      <h2>{t.overviewTitle}</h2>
+      <p>{t.overviewText}</p>
+    </div>
+    <div class="media-frame">
+      <video autoplay muted loop playsinline preload="metadata" src={url('/videos/munin-2-0-pro.mp4')} aria-hidden="true"></video>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="container narrow">
+    <p class="eyebrow">{t.distEyebrow}</p>
+    <h2>{t.distTitle}</h2>
+    <p>{t.distText}</p>
+  </div>
+</section>
+
+<Cta
+  eyebrow={t.ctaEyebrow}
+  title={t.ctaTitle}
+  href={`mailto:${CONTACT.email}`}
+  text={t.ctaText}
+  image={img('bilder/munin-2-0-pro-cta-platzhalter.jpg')}
+/>

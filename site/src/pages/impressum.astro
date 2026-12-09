@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { legalHtml } from '../lib/legal';
+const html = legalHtml('impressum');
+---
+<Base title="Impressum" lang="de">
+  <article class="container prose" set:html={html} />
+</Base>

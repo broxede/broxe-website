@@ -1,0 +1,121 @@
+---
+import '../styles/global.css';
+import { url, CONTACT } from '../lib/site';
+import logo from '../assets/logos/logo-broxe-marine.svg';
+
+interface Props {
+  title: string;
+  description?: string;
+  lang?: 'de' | 'en';
+  /** Pfad der Seite in der anderen Sprache (falls vorhanden) */
+  altPath?: string;
+}
+const { title, description = '', lang = 'de', altPath } = Astro.props;
+const en = lang === 'en';
+const home = en ? '/en' : '/';
+
+const nav = en
+  ? [
+      { label: 'Products', href: '/en#products' },
+      { label: 'Production', href: '/produktion' },
+      { label: 'Trade & Distribution', href: '/handel-distribution' },
+      { label: 'About us', href: '/uber-uns' },
+      { label: 'Partners', href: '/en#partners' },
+    ]
+  : [
+      { label: 'Produkte', href: '/#products' },
+      { label: 'Produktion', href: '/produktion' },
+      { label: 'Handel & Distribution', href: '/handel-distribution' },
+      { label: 'Über uns', href: '/uber-uns' },
+      { label: 'Partner', href: '/#partners' },
+    ];
+
+const deHref = en ? (altPath ?? '/') : Astro.url.pathname;
+const enHref = en ? Astro.url.pathname : (altPath ?? '/en');
+const current = Astro.url.pathname.replace(/\/$/, '');
+---
+<!doctype html>
+<html lang={en ? 'en' : 'de'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <meta name="theme-color" content="#0b2545" />
+    <link rel="icon" href={url('/favicon.ico')} sizes="any" />
+    <link rel="apple-touch-icon" href={url('/apple-touch-icon.png')} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{en ? 'Skip to content' : 'Zum Inhalt springen'}</a>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href={url(home)} aria-label="Broxe – Home">
+          <img src={logo.src} width="120" height="60" alt="Broxe Marine" />
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Menü</span>
+          <span class="bars" aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label={en ? 'Main navigation' : 'Hauptnavigation'}>
+          <ul>
+            {nav.map((n) => (
+              <li>
+                <a href={url(n.href)} aria-current={current === url(n.href).replace(/\/$/, '') ? 'page' : undefined}>{n.label}</a>
+              </li>
+            ))}
+          </ul>
+          <div class="nav-end">
+            <div class="lang" aria-label="Sprache / Language">
+              {en ? <a href={url(deHref)} hreflang="de">DE</a> : <span aria-current="true">DE</span>}
+              <span aria-hidden="true">/</span>
+              {en ? <span aria-current="true">EN</span> : <a href={url(enHref)} hreflang="en">EN</a>}
+            </div>
+            <a class="btn btn-small" href={`mailto:${CONTACT.email}`}>{en ? 'Contact' : 'Kontakt'}</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <img class="footer-logo" src={logo.src} width="120" height="60" alt="Broxe Marine" loading="lazy" />
+        </div>
+        <address>
+          <strong>Broxe GmbH &amp; Co. KG</strong><br />
+          Haart 224, 24539 Neumünster<br />
+          <a href={CONTACT.tel}>{CONTACT.phone}</a><br />
+          <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+        </address>
+        <nav aria-label={en ? 'Legal' : 'Rechtliches'}>
+          <ul class="footer-links">
+            <li><a href={url('/impressum')}>Impressum</a></li>
+            <li><a href={url('/datenschutz')}>Datenschutz</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="container footer-bottom">© 2026 BROXE MARINE PRODUCTS</div>
+    </footer>
+
+    <script>
+      const btn = document.querySelector<HTMLButtonElement>('.nav-toggle');
+      const nav = document.getElementById('site-nav');
+      btn?.addEventListener('click', () => {
+        const open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        nav?.classList.toggle('open', !open);
+      });
+      nav?.querySelectorAll('a').forEach((a) =>
+        a.addEventListener('click', () => {
+          btn?.setAttribute('aria-expanded', 'false');
+          nav.classList.remove('open');
+        }),
+      );
+    </script>
+  </body>
+</html>

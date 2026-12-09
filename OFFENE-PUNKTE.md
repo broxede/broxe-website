@@ -29,7 +29,6 @@ Stand: 09.12.2026, erste Astro-Version (Vorschau unter https://broxede.github.io
 - EN-Startseite: Bei „Production“ und „Trade & Distribution“ fehlen (wie im Original) die „More info“-Links,
   Mustang Survival und Soop haben keinen Link, „Why Broxe?“ hat kein „Learn more“.
 - Tippfehler im Original: „More Infomations“ (OdinsGuard-Karte auf /en).
-- GMM: auf DE „Jetzt anfragen“ (mailto), auf EN Link zu https://gmm-yacht.de. Vereinheitlichen?
 
 ## Texte (1:1 übernommen, Aufräumen mit Lorenz)
 
@@ -40,7 +39,6 @@ Stand: 09.12.2026, erste Astro-Version (Vorschau unter https://broxede.github.io
 - Über uns: „Broxe GmbH & Co.“ (ohne KG) im letzten Satz; Überschrift „Über Uns“ mit großem U.
 - Soop: TWL-KIT-Block auf der deutschen Seite ist englisch („Request now“ …).
 - MUNIN: Hero-Überschrift und Einleitung beginnen beide mit „Führend in passiver Drohnenerkennung …“.
-- Ecoworks Marine verlinkt auf https://b-trident.com – richtig?
 - Kataloge „2025/26“ (Mustang, MUNIN) – noch aktuell?
 
 ## Datenschutz / Rechtliches
@@ -64,3 +62,15 @@ Stand: 09.12.2026, erste Astro-Version (Vorschau unter https://broxede.github.io
 
 - Seiten ohne eigene Beschreibung (Produktion, Handel, Über uns, Mustang, Soop, Impressum, Datenschutz) haben kein meta description, weil das Original keine hatte. Texte dafür mit Lorenz festlegen.
 - Posterbilder für die Videos liegen in site/public/posters (Standbild per macOS QuickLook erzeugt).
+
+## Entfernte Marken (Entscheidung Lorenz, 09.12.2026)
+
+- Ecoworks Marine, Tikal Marine Systems und MSM PowerSailWinch sind von der Vorschau entfernt: Karten auf der Startseite DE/EN,
+  Logos in der Partnerleiste und bei „Marken, die uns vertrauen“ (Handel), die Produktgruppe „Nachhaltige Reinigungsmittel“ (Handel)
+  und das Ecoworks-Produktfoto auf /produktion.
+- Alte URLs: Keine der drei Marken hatte eine eigene Seite auf broxe.de, es gab nur externe Links (tikal-online.de, powersailwinch.com,
+  b-trident.com). In `redirects/alte-urls.txt` ist deshalb nichts weiterzuleiten.
+- Die Dateien bleiben in der Sicherung (`assets/`, `content/`) unverändert erhalten.
+- GMM: „Jetzt anfragen“ / „Request now“ führt auf DE und EN an info@broxe.de (der Link zu gmm-yacht.de ist entfernt).
+- Zu prüfen: `assets/bilder/produktion-entwicklung-design.webp` (Original-Dateiname „eco_ph_max_ranchi“) wird auf /produktion und /uber-uns gezeigt.
+  Falls das ein Ecoworks-Foto ist, bitte Bescheid geben, dann tausche ich es aus.

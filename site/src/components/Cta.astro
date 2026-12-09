@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { url } from '../lib/site';
 interface Props {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   href: string;
   text: string;
@@ -19,7 +19,7 @@ const { eyebrow, title, href, text, image } = Astro.props;
   )}
   <div class="container cta-inner">
     <h2><a href={url(href)}>{title}</a></h2>
-    <p class="kicker">{eyebrow}</p>
+    {eyebrow && <p class="kicker">{eyebrow}</p>}
     <p class="lead">{text}</p>
   </div>
 </section>

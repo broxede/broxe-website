@@ -38,10 +38,8 @@ interface Props {
 const { t } = Astro.props;
 const partnerLogos = [
   ['logos/logo-cabin-denmark.svg', 'Cabin Denmark'],
-  ['logos/logo-ecoworks-marine-blau.svg', 'EcoWorks Marine'],
   ['logos/logo-soop.svg', 'Soop'],
   ['logos/logo-mustang-survival.png', 'Mustang Survival'],
-  ['logos/logo-tikal-marine.png', 'Tikal Marine Systems'],
 ] as const;
 ---
 <Hero eyebrow={t.eyebrow} title={t.h1} lead={t.lead} video="/videos/startseite-hero-cabin-kurzvideo.mp4" />
@@ -64,11 +62,11 @@ const partnerLogos = [
   <div class="container">
     <div class="section-head">
       <h2>{t.brandsTitle}</h2>
-      <p class="kicker">{t.brandsEyebrow}</p>
+      {t.brandsEyebrow && <p class="kicker">{t.brandsEyebrow}</p>}
       <p class="lead">{t.brandsText}</p>
       <p><strong>{t.inquiries}</strong><br /><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></p>
     </div>
-    <div class="grid grid-3">
+    <div class="grid grid-2">
       {t.brands.map((b) => (
         <article class="card brand-card">
           <div class="brand-logo">
@@ -89,7 +87,7 @@ const partnerLogos = [
   <div class="container split">
     <div>
       <h2>{t.whyTitle}</h2>
-      <p class="kicker">{t.whyEyebrow}</p>
+      {t.whyEyebrow && <p class="kicker">{t.whyEyebrow}</p>}
       <ul class="checklist">
         {t.why.map((w) => <li>{w}</li>)}
       </ul>

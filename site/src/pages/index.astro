@@ -3,20 +3,20 @@ import Base from '../layouts/Base.astro';
 import Home from '../components/Home.astro';
 import { CONTACT } from '../lib/site';
 
-// Texte 1:1 aus content/index.md
+// Texte aus content/index.md, überarbeitet nach Lorenz' Entscheidungen vom 09.12.2026 (TEXTVORSCHLAEGE.md)
 const t = {
-  eyebrow: 'Broxe GmbH & Co. KG',
+  eyebrow: '',
   h1: 'Maritime Technik aus Deutschland',
-  lead: 'Broxe ist Hersteller der Premium-Marke CABIN DENMARK und zuverlässiger Partner für maritimes OEM-Engineering, Komponentenproduktion und Handelslösungen.',
+  lead: 'Broxe stellt die Marke CABIN DENMARK her, fertigt Komponenten für andere Hersteller und vertreibt internationale Marinemarken.',
   services: [
     {
       title: 'Produktion',
-      text: 'Modernste Fertigung „Made in Germany“: von Serienkomponenten bis zu maßgeschneiderten OEM-Lösungen für maritime Anwendungen. Qualität, Präzision und Zuverlässigkeit direkt vom Hersteller.',
+      text: 'Wir fertigen in Norddeutschland Serienkomponenten und OEM-Lösungen für maritime Anwendungen.',
       link: { label: 'Mehr Infos', href: '/produktion' },
     },
     {
       title: 'Handel & Distribution',
-      text: 'Entdecken Sie ausgewählte Premium-Komponenten von CABIN DENMARK und weiteren starken Marken, direkt verfügbar für Werften, Ausstatter und den maritimen Fachhandel.',
+      text: 'Wir liefern Komponenten von CABIN DENMARK und weiteren Marken an Werften, Ausstatter und den maritimen Fachhandel.',
       link: { label: 'Mehr Infos', href: '/handel-distribution' },
     },
     {
@@ -25,51 +25,30 @@ const t = {
       link: { label: 'Kontakt aufnehmen', href: `mailto:${CONTACT.email}` },
     },
   ],
-  brandsEyebrow: 'Unsere Markenwelten',
-  brandsTitle: 'Innovative Lösungen für den maritimen Bereich',
-  brandsText: 'Von leistungsstarken Kleb- und Dichtstoffen über smarte E-Winschen, professionelle Sicherheitsausrüstung und nachhaltige Reinigungsprodukte bis hin zu hochwertiger Beleuchtung und zuverlässiger Antennentechnologie: Unsere Produktbereiche vereinen Qualität, Präzision und Innovation für höchste Ansprüche auf See.',
-  inquiries: 'Geschäfts- und Privatkundenanfragen',
+  brandsEyebrow: '',
+  brandsTitle: 'Unsere Marken',
+  brandsText: 'Unsere Produktbereiche: Sicherheitsausrüstung, Beleuchtung, Antennen und Drohnenerkennung.',
+  inquiries: 'Anfragen von Firmen und Privatkunden',
   brands: [
-    {
-      logo: 'logos/logo-tikal-marine.png',
-      logoHref: 'https://www.tikal-online.de',
-      name: 'Tikal Marine Systems',
-      text: 'TIKAL Marine Systems steht für hochwertige Lösungen im professionellen Yacht- und Bootsbau. Mit Produkten wie dem leistungsstarken Marinekleber <strong>TIKALFLEX Contact 12</strong>, der Premium-Teakdeckverfugung <strong>TSCplus</strong> sowie dem bewährten Korrosionsschutzmittel <strong>TEF-GEL</strong> bietet das Unternehmen Qualität und Innovation auf höchstem Niveau. Ergänzt wird das Sortiment durch ein breites, umfassendes Programm an Kleb- und Dichtstoffen, Pflegeprodukten und Spezialwerkzeugen für anspruchsvolle Anwendungen auf See.',
-      link: { label: 'Zur Webseite', href: 'https://www.tikal-online.de' },
-    },
-    {
-      logo: 'logos/logo-msm-powersailwinch.svg',
-      logoHref: 'https://www.powersailwinch.com',
-      name: 'MSM PowerSailWinch',
-      text: 'Die <strong>MSM PowerSailWinch</strong> ist eine innovative E-Winsch, die durch ihren integrierten Elektromotor kraftvolles und effizientes Arbeiten an Bord ermöglicht, ohne zusätzlichen Raum für einen Motor in Anspruch zu nehmen. Dank der praktischen <strong>Rewind-Funktion</strong> lassen sich Schoten und Leinen komfortabel dichtholen und fieren, alles mit nur einem Knopfdruck. Zusätzlich bietet MSM die Möglichkeit, individuelle <strong>Custom-Anfragen</strong> umzusetzen, um die Winsch perfekt an die spezifischen Anforderungen von Eignern und Werften anzupassen. Höchste Qualität und Präzision Made in Germany!',
-      link: { label: 'Zur Webseite', href: 'https://www.powersailwinch.com' },
-    },
     {
       logo: 'logos/logo-mustang-survival-schwarz.png',
       logoHref: '/mustang-survival',
       name: 'Mustang Survival',
-      text: '<strong>Mustang Survival</strong> wurde 1967 gegründet und setzt seit fast 60 Jahren Maßstäbe in der maritimen Sicherheit, um das Erlebnis auf dem Wasser sicherer und besser zu machen. Das Unternehmen hat Produkte für <strong>Hochseerennsegler und Profisportler und auch</strong> <strong>NASA, Navy SEALs, Küstenwache, Polizei und Militär</strong> entwickelt, konstruiert und gefertigt. Mit derselben kompromisslosen Leidenschaft widmet sich Mustang Survival jedem Detail seiner Kollektionen: von innovativer Segelbekleidung und Rettungswesten bis hin zu professioneller Ausrüstung für höchste Ansprüche.',
+      text: '<strong>Mustang Survival</strong> wurde 1967 gegründet und setzt seit fast 60 Jahren Maßstäbe in der maritimen Sicherheit, um das Erlebnis auf dem Wasser sicherer und besser zu machen. Mustang Survival entwickelt und fertigt Ausrüstung für Hochseesegler, Profisportler, die NASA, Navy SEALs, Küstenwachen, Polizei und Militär. Mit derselben kompromisslosen Leidenschaft widmet sich Mustang Survival jedem Detail seiner Kollektionen: von innovativer Segelbekleidung und Rettungswesten bis hin zu professioneller Ausrüstung für höchste Ansprüche.',
       link: { label: 'Mehr Informationen', href: '/mustang-survival' },
-    },
-    {
-      logo: 'logos/logo-ecoworks-marine-blau.svg',
-      logoHref: 'https://b-trident.com',
-      name: 'Ecoworks Marine',
-      text: '<strong>Ecoworks Marine</strong> wurde mit der Mission gegründet, nachhaltige Reinigungslösungen für die maritime Welt zu schaffen. Seit vielen Jahren entwickelt das Unternehmen leistungsstarke, biologisch abbaubare Produkte, die höchste Reinigungseffizienz mit größtmöglicher Umweltverträglichkeit verbinden. Ob im Segelsport, im Yachteinsatz oder in der gewerblichen Schifffahrt: <strong>Ecoworks Marine</strong> bietet eine umweltfreundliche Alternative zu herkömmlichen Reinigungsmitteln und setzt neue Standards für verantwortungsbewusste Pflege an Bord.',
-      link: { label: 'Zur Webseite', href: 'https://b-trident.com' },
     },
     {
       logo: 'logos/logo-cabin-denmark-bildmarke-wortmarke-slogan-blau.png',
       logoHref: 'https://cabindenmark.com',
       name: 'Cabin Denmark',
-      text: '<strong>Cabin Denmark</strong> steht seit vielen Jahren für hochwertige Lichtlösungen speziell für Yachten und den maritimen Bereich. Das Unternehmen entwickelt und produziert elegante <strong>Yacht Lights</strong>, die modernes Design mit energieeffizienter LED-Technologie verbinden. Mit einem klaren Fokus auf Qualität, Langlebigkeit und individuelle Anpassungsmöglichkeiten sorgt <strong>Cabin Denmark</strong> für stimmungsvolles, funktionales Licht an Bord, von exklusiven Neubauten bis hin zu Refit-Projekten.',
+      text: '<strong>Cabin Denmark</strong> steht seit vielen Jahren für hochwertige Lichtlösungen speziell für Yachten und den maritimen Bereich. Das Unternehmen entwickelt und produziert elegante <strong>Yacht Lights</strong>, die modernes Design mit energieeffizienter LED-Technologie verbinden. Mit einem klaren Fokus auf Qualität, Langlebigkeit und individuelle Anpassungsmöglichkeiten sorgt <strong>Cabin Denmark</strong> für stimmungsvolles, funktionales Licht an Bord, für Neubauten und Refits.',
       link: { label: 'Zur Webseite', href: 'https://cabindenmark.com' },
     },
     {
       logo: 'logos/logo-gmm.svg',
       logoHref: `mailto:${CONTACT.email}`,
       name: 'GMM',
-      text: '<strong>GMM</strong> steht für zuverlässige Antennentechnologie im maritimen Umfeld, seit Jahrzehnten bewährt auf Yachten, Behördenbooten und Berufsschiffen. Die beliebten <strong>RR-Antennen / RR-Antennas</strong>, ursprünglich entwickelt von <strong>RR-Elektronic</strong>, werden auch weiterhin in robuster Qualität produziert und über Broxe vertrieben. Entwickelt für dauerhaft störungsfreien Empfang unter härtesten Bedingungen, sind die GMM-Antennen die erste Wahl für anspruchsvolle Anwendungen an Bord. Langlebig, montagefreundlich und kompatibel mit allen gängigen Systemen. <strong>GMM bleibt die Konstante für sichere Kommunikation auf See.</strong>',
+      text: '<strong>GMM</strong> steht für zuverlässige Antennentechnologie im maritimen Umfeld, seit Jahrzehnten bewährt auf Yachten, Behördenbooten und Berufsschiffen. Die beliebten <strong>RR-Antennen / RR-Antennas</strong>, ursprünglich entwickelt von <strong>RR-Elektronic</strong>, werden auch weiterhin in robuster Qualität produziert und über Broxe vertrieben. Entwickelt für dauerhaft störungsfreien Empfang unter härtesten Bedingungen, sind die GMM-Antennen die erste Wahl für anspruchsvolle Anwendungen an Bord. Langlebig, montagefreundlich und kompatibel mit allen gängigen Systemen.',
       link: { label: 'Jetzt anfragen', href: `mailto:${CONTACT.email}` },
     },
     {
@@ -80,11 +59,11 @@ const t = {
       link: { label: 'Mehr Informationen', href: '/munin-2-0-pro' },
     },
   ],
-  whyEyebrow: 'Warum Broxe?',
-  whyTitle: 'Verlässlichkeit. Qualität. Erfahrung.',
+  whyEyebrow: '',
+  whyTitle: 'Warum Broxe?',
   why: [
-    'Made in Germany: Entwicklung & Fertigung in Norddeutschland',
-    'Fokus auf maritimes Umfeld: resistent, langlebig, zertifiziert',
+    'Entwicklung und Fertigung in Norddeutschland',
+    'Für den Einsatz auf See gebaut und zertifiziert',
     'Erfahrung aus über 200 OEM-Projekten',
     'Schlanke Prozesse, kurze Lieferzeiten',
     'Partner der führenden Werften und Systemanbieter',
@@ -93,9 +72,9 @@ const t = {
   partnersLabel: 'Partner',
   soopText: 'SOOP ist eine Helmholtz-Plattform für innovative, globale Meeresbeobachtung, die Klima- und Ozeandaten sammelt und Akteure aus Wissenschaft, Wirtschaft und Gesellschaft vernetzt.',
   soopLink: { label: 'Mehr erfahren', href: '/soop' },
-  ctaEyebrow: 'Zusammenarbeit',
+  ctaEyebrow: '',
   ctaTitle: 'Sie haben ein Projekt oder möchten mit uns zusammenarbeiten?',
-  ctaText: 'Lassen Sie uns über Ihre Ideen sprechen. Wir freuen uns auf neue Partnerschaften, ob als OEM-Hersteller oder Vertriebspartner.',
+  ctaText: 'Schreiben Sie uns, ob als OEM-Kunde oder als Marke, die einen Vertriebspartner sucht.',
 };
 ---
 <Base

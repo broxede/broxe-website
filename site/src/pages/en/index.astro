@@ -3,19 +3,19 @@ import Base from '../../layouts/Base.astro';
 import Home from '../../components/Home.astro';
 import { CONTACT } from '../../lib/site';
 
-// Texte 1:1 aus content/en-index.md
+// Texte aus content/en-index.md, sinngemäß angeglichen an die DE-Startseite (09.12.2026)
 const t = {
-  eyebrow: 'Broxe GmbH & Co. KG',
+  eyebrow: '',
   h1: 'Maritime Technology from Germany',
-  lead: 'Broxe is the manufacturer of the premium brand CABIN DENMARK and a reliable partner for maritime OEM engineering, component production, and trading solutions.',
+  lead: 'Broxe manufactures the CABIN DENMARK brand, produces components for other manufacturers, and distributes international marine brands.',
   services: [
     {
       title: 'Production',
-      text: 'State-of-the-art manufacturing "Made in Germany": from series components to tailored OEM solutions for maritime applications. Quality, precision, and reliability directly from the manufacturer.',
+      text: 'We manufacture series components and OEM solutions for maritime applications in Northern Germany.',
     },
     {
       title: 'Trade & Distribution',
-      text: 'Discover selected premium components from CABIN DENMARK and other leading brands, directly available for shipyards, fitters, and the marine trade.',
+      text: 'We supply components from CABIN DENMARK and other brands to shipyards, fitters, and the marine trade.',
     },
     {
       title: 'Request Contract Manufacturing',
@@ -23,50 +23,29 @@ const t = {
       link: { label: 'Contact us', href: `mailto:${CONTACT.email}` },
     },
   ],
-  brandsEyebrow: 'Our Brand Worlds',
-  brandsTitle: 'Innovative Solutions for the Maritime Sector',
-  brandsText: 'From powerful adhesives and sealants to smart e-winches, professional safety equipment, sustainable cleaning products, high-quality lighting, and reliable antenna technology: our product areas combine quality, precision, and innovation for the highest demands at sea.',
-  inquiries: 'Business and private customer inquiries',
+  brandsEyebrow: '',
+  brandsTitle: 'Our brands',
+  brandsText: 'Our product areas: safety equipment, lighting, antennas, and drone detection.',
+  inquiries: 'Inquiries from companies and private customers',
   brands: [
-    {
-      logo: 'logos/logo-tikal-marine.png',
-      logoHref: 'https://www.tikal-online.de',
-      name: 'Tikal Marine Systems',
-      text: 'TIKAL Marine Systems stands for high-quality solutions in professional yacht and boat building. With products such as the powerful marine adhesive <strong>TIKALFLEX Contact 12</strong>, the premium teak deck sealant <strong>TSCplus</strong>, and the proven corrosion protection <strong>TEF-GEL</strong>, the company offers top-tier quality and innovation. The range is complemented by a comprehensive program of adhesives and sealants, care products, and specialized tools for demanding applications at sea.',
-      link: { label: 'To website', href: 'https://www.tikal-online.de' },
-    },
-    {
-      logo: 'logos/logo-msm-powersailwinch.svg',
-      logoHref: 'https://www.powersailwinch.com',
-      name: 'MSM PowerSailWinch',
-      text: 'The <strong>MSM PowerSailWinch</strong> is an innovative e-winch that, thanks to its integrated electric motor, enables powerful and efficient work on board without taking up extra space for a motor. The handy <strong>rewind function</strong> allows you to easily sheet in and ease lines, all at the push of a button. MSM also offers the possibility to implement custom requests to perfectly adapt the winch to the specific requirements of owners and shipyards. Top quality and precision made in Germany!',
-      link: { label: 'To website', href: 'https://www.powersailwinch.com' },
-    },
     {
       logo: 'logos/logo-mustang-survival.png',
       name: 'Mustang Survival',
-      text: '<strong>Mustang Survival</strong> was founded in 1967 and has been setting standards in maritime safety for almost 60 years, making experiences on the water safer and better. The company has developed, designed, and produced products for <strong>offshore racing sailors and professional athletes as well as</strong> <strong>NASA, Navy SEALs, Coast Guard, police, and military.</strong> With the same uncompromising passion, Mustang Survival is dedicated to every detail of its collections: from innovative sailing apparel and life jackets to professional equipment for the highest demands.',
-    },
-    {
-      logo: 'logos/logo-ecoworks-marine-blau.svg',
-      logoHref: 'https://b-trident.com',
-      name: 'Ecoworks Marine',
-      text: '<strong>Ecoworks Marine</strong> was founded with the mission to create sustainable cleaning solutions for the maritime world. For many years, the company has been developing powerful, biodegradable products that combine top cleaning performance with maximum environmental compatibility. Whether in sailing, yachting, or commercial shipping: <strong>Ecoworks Marine</strong> offers an eco-friendly alternative to conventional cleaning agents and sets new standards for responsible care onboard.',
-      link: { label: 'To website', href: 'https://b-trident.com' },
+      text: '<strong>Mustang Survival</strong> was founded in 1967 and has been setting standards in maritime safety for almost 60 years, making experiences on the water safer and better. Mustang Survival develops and manufactures equipment for offshore sailors, professional athletes, NASA, Navy SEALs, coast guards, police, and the military. With the same uncompromising passion, Mustang Survival is dedicated to every detail of its collections: from innovative sailing apparel and life jackets to professional equipment for the highest demands.',
     },
     {
       logo: 'logos/logo-cabin-denmark-bildmarke-wortmarke-slogan-blau.png',
       logoHref: 'https://cabindenmark.com',
       name: 'Cabin Denmark',
-      text: '<strong>Cabin Denmark</strong> has stood for many years for high-quality lighting solutions designed especially for yachts and the maritime sector. The company develops and manufactures elegant <strong>Yacht Lights</strong>, combining modern design with energy-efficient LED technology. With a clear focus on quality, durability, and individual customization options, <strong>Cabin Denmark</strong> delivers atmospheric, functional lighting onboard, from exclusive new builds to refit projects.',
+      text: '<strong>Cabin Denmark</strong> has stood for many years for high-quality lighting solutions designed especially for yachts and the maritime sector. The company develops and manufactures elegant <strong>Yacht Lights</strong>, combining modern design with energy-efficient LED technology. With a clear focus on quality, durability, and individual customization options, <strong>Cabin Denmark</strong> delivers atmospheric, functional lighting onboard, for new builds and refits.',
       link: { label: 'To website', href: 'https://cabindenmark.com' },
     },
     {
       logo: 'logos/logo-gmm.svg',
-      logoHref: 'https://gmm-yacht.de',
+      logoHref: `mailto:${CONTACT.email}`,
       name: 'GMM',
-      text: '<strong>GMM</strong> stands for reliable antenna technology in the maritime environment, proven for decades on yachts, government vessels, and commercial ships. The popular <strong>RR-Antennen / RR-Antennas</strong>, originally developed by <strong>RR-Elektronic</strong>, continue to be produced in rugged quality and distributed by Broxe. Designed for uninterrupted reception under the toughest conditions, GMM antennas are the first choice for demanding onboard applications. Durable, easy to install, and compatible with all common systems. <strong>GMM remains the constant for reliable communication at sea.</strong>',
-      link: { label: 'To website', href: 'https://gmm-yacht.de' },
+      text: '<strong>GMM</strong> stands for reliable antenna technology in the maritime environment, proven for decades on yachts, government vessels, and commercial ships. The popular <strong>RR-Antennen / RR-Antennas</strong>, originally developed by <strong>RR-Elektronic</strong>, continue to be produced in rugged quality and distributed by Broxe. Designed for uninterrupted reception under the toughest conditions, GMM antennas are the first choice for demanding onboard applications. Durable, easy to install, and compatible with all common systems.',
+      link: { label: 'Request now', href: `mailto:${CONTACT.email}` },
     },
     {
       logo: 'logos/logo-odinsguard.svg',
@@ -76,20 +55,20 @@ const t = {
       link: { label: 'More information', href: '/en/munin-2-0-pro' },
     },
   ],
-  whyEyebrow: 'Why Broxe?',
-  whyTitle: 'Reliability. Quality. Experience.',
+  whyEyebrow: '',
+  whyTitle: 'Why Broxe?',
   why: [
-    'Made in Germany: Development & manufacturing in Northern Germany',
-    'Focus on the maritime environment: resistant, durable, certified',
+    'Development and manufacturing in Northern Germany',
+    'Built and certified for use at sea',
     'Experience from over 200 OEM projects',
     'Streamlined processes, short delivery times',
     'Partner to leading shipyards and system suppliers',
   ],
   partnersLabel: 'Partners',
   soopText: 'SOOP is a Helmholtz platform for innovative, global ocean observation, collecting climate and ocean data and connecting stakeholders from science, business, and society.',
-  ctaEyebrow: 'Collaboration',
+  ctaEyebrow: '',
   ctaTitle: 'Do you have a project or would you like to work with us?',
-  ctaText: "Let's talk about your ideas. We look forward to new partnerships, as an OEM manufacturer or sales partner.",
+  ctaText: 'Write to us, whether as an OEM customer or as a brand looking for a sales partner.',
 };
 ---
 <Base

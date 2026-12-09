@@ -1,2 +1,8 @@
 .DS_Store
 *.docx
+
+# Werkzeuge (Skills), nicht Teil der Seite
+.agents/
+.claude/
+skills-lock.json
+.hallmark/

@@ -39,7 +39,7 @@ const logos = [
         <h2>Import, Beratung und Distribution – alles aus einer Hand</h2>
         <p class="lead">Als erfahrener Vertriebspartner für maritimes Zubehör bringen wir internationale Marken erfolgreich in den europäischen Markt. Von der technischen Beratung über Import-Logistik bis zur Lagerhaltung: Broxe bietet Herstellern einen kompletten Marktzugang – effizient, fachlich versiert und mit Fokus auf maritimen Bedarf.</p>
       </div>
-      <h2 style="font-size:1.5rem">Unsere Leistungen im Handel</h2>
+      <h2 class="head-sub">Unsere Leistungen im Handel</h2>
       <div class="grid grid-3">
         {leistungen.map((l) => (
           <article class="card">
@@ -55,10 +55,10 @@ const logos = [
   <section class="section section-dark">
     <div class="container split">
       <div>
-        <p class="eyebrow">BMMS</p>
         <h2>Brockhausen Marinevertrieb (BMMS) – Unsere Sales-Unit</h2>
+        <p class="kicker">BMMS</p>
         <p>Mit BMMS setzen wir auf starke Vertriebsstrukturen, enge Fachhandelskontakte und fundiertes Produkt-Know-how. Gemeinsam bringen wir Produkte effizient zu Werften, Ausrüstern und Fachhändlern in Europa.</p>
-        <p><a class="link-arrow" href="https://marinevertrieb.de/">Mehr zu BMMS erfahren</a></p>
+        <p><a class="link-more" href="https://marinevertrieb.de/">Mehr zu BMMS erfahren</a></p>
       </div>
       <Pic src={img('bilder/segelyacht-redcharlie-unsplash.jpg')} />
     </div>
@@ -67,7 +67,7 @@ const logos = [
   <section class="section">
     <div class="container">
       <h2>Typische Produktgruppen im Sortiment</h2>
-      <div class="grid grid-4" style="margin-top:2rem">
+      <div class="grid grid-4 mt-l">
         {gruppen.map((g) => (
           <article class="card">
             <h3>{g.title}</h3>
@@ -81,8 +81,8 @@ const logos = [
   <section class="section section-sea">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Maritime Marken. Nachhaltig vertrieben.</p>
         <h2>Marken, die uns vertrauen</h2>
+        <p class="kicker">Maritime Marken. Nachhaltig vertrieben.</p>
       </div>
       <ul class="logo-wall">
         {logos.map(([src, alt]) => <li><Pic src={img(src)} alt={alt} sizes="200px" /></li>)}

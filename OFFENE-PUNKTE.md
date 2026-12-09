@@ -57,7 +57,10 @@ Stand: 09.12.2026, erste Astro-Version (Vorschau unter https://broxede.github.io
   Für den Livegang entfernen und `site`/`base` in `site/astro.config.mjs` auf https://broxe.de umstellen.
 - Weiterleitungen (301) aus `redirects/alte-urls.txt` einrichten, sobald Domain und Hosting feststehen.
 - Videos werden unverändert ausgeliefert (u. a. `mustang-survival-marine.mp4` mit 39 MB, Hero-Video Mustang 13 MB).
-  Für schnellere Ladezeiten neu komprimieren und Posterbilder ergänzen.
+  Für schnellere Ladezeiten neu komprimieren. Posterbilder sind inzwischen vorhanden.
 - Schriften: Die Vorschau nutzt Systemschriften. Hausschrift von Broxe klären.
 - Kein Kontaktformular, alle Anfragen laufen über mailto:info@broxe.de.
 - Bilder haben noch keine Alt-Texte (im Original ebenfalls leer, siehe `assets/inventar.csv`).
+
+- Seiten ohne eigene Beschreibung (Produktion, Handel, Über uns, Mustang, Soop, Impressum, Datenschutz) haben kein meta description, weil das Original keine hatte. Texte dafür mit Lorenz festlegen.
+- Posterbilder für die Videos liegen in site/public/posters (Standbild per macOS QuickLook erzeugt).

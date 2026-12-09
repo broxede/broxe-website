@@ -18,8 +18,8 @@ const { eyebrow, title, href, text, image } = Astro.props;
     </div>
   )}
   <div class="container cta-inner">
-    <p class="eyebrow">{eyebrow}</p>
-    <h2><a href={url(href)}>{title} <span aria-hidden="true">→</span></a></h2>
+    <h2><a href={url(href)}>{title}</a></h2>
+    <p class="kicker">{eyebrow}</p>
     <p class="lead">{text}</p>
   </div>
 </section>

@@ -50,10 +50,10 @@ const partnerLogos = [
   <div class="container grid grid-3">
     {t.services.map((s, i) => (
       <article class="card">
-        <h2 style="font-size:1.5rem">{s.title}</h2>
+        <h2 class="head-sub">{s.title}</h2>
         <p>{s.text}</p>
         {s.link && (
-          <a class:list={[i === 2 ? 'btn btn-small' : 'link-arrow']} style={i === 2 ? 'align-self:flex-start;margin-top:auto' : undefined} href={url(s.link.href)}>{s.link.label}</a>
+          <a class:list={[i === 2 ? 'btn btn-small' : 'link-more']} href={url(s.link.href)}>{s.link.label}</a>
         )}
       </article>
     ))}
@@ -63,8 +63,8 @@ const partnerLogos = [
 <section class="section section-tint" id="products">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow">{t.brandsEyebrow}</p>
       <h2>{t.brandsTitle}</h2>
+      <p class="kicker">{t.brandsEyebrow}</p>
       <p class="lead">{t.brandsText}</p>
       <p><strong>{t.inquiries}</strong><br /><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></p>
     </div>
@@ -78,7 +78,7 @@ const partnerLogos = [
           </div>
           <h3>{b.name}</h3>
           <p set:html={b.text} />
-          {b.link && <a class="link-arrow" href={url(b.link.href)}>{b.link.label}</a>}
+          {b.link && <a class="link-more" href={url(b.link.href)}>{b.link.label}</a>}
         </article>
       ))}
     </div>
@@ -88,12 +88,12 @@ const partnerLogos = [
 <section class="section">
   <div class="container split">
     <div>
-      <p class="eyebrow">{t.whyEyebrow}</p>
       <h2>{t.whyTitle}</h2>
+      <p class="kicker">{t.whyEyebrow}</p>
       <ul class="checklist">
         {t.why.map((w) => <li>{w}</li>)}
       </ul>
-      {t.whyLink && <p style="margin-top:2rem"><a class="btn btn-ghost" href={url(t.whyLink.href)}>{t.whyLink.label}</a></p>}
+      {t.whyLink && <p class="mt-l"><a class="btn btn-ghost" href={url(t.whyLink.href)}>{t.whyLink.label}</a></p>}
     </div>
     <Pic src={img('bilder/segelyacht-redcharlie-unsplash.jpg')} />
   </div>
@@ -105,12 +105,12 @@ const partnerLogos = [
     <ul class="logo-wall">
       {partnerLogos.map(([src, alt]) => <li><Pic src={img(src)} alt={alt} sizes="200px" /></li>)}
     </ul>
-    <div class="split" style="margin-top:4rem">
+    <div class="split mt-xl">
       <Pic src={img('bilder/segelboot-am-wind.jpg')} />
       <div>
-        <h3 style="font-size:1.8rem">Soop</h3>
+        <h3 class="head-sub">Soop</h3>
         <p class="lead">{t.soopText}</p>
-        {t.soopLink && <a class="link-arrow" href={url(t.soopLink.href)}>{t.soopLink.label}</a>}
+        {t.soopLink && <a class="link-more" href={url(t.soopLink.href)}>{t.soopLink.label}</a>}
       </div>
     </div>
   </div>

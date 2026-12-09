@@ -28,7 +28,7 @@ const fakten = [
     cta={{ label: 'Katalog anfordern', href: `mailto:${CONTACT.email}` }}
   />
 
-  <section class="section" style="padding-bottom:0">
+  <section class="section section-flush">
     <div class="container features">
       <div><h2>Mission-ready Equipment</h2><p>Defence, Government &amp; Commercial Marine</p></div>
       <div><h2>Zertifiziert</h2><p>nach NATO/NSN, SOLAS, IMO &amp; USCG</p></div>
@@ -39,15 +39,15 @@ const fakten = [
   <section class="section">
     <div class="container grid grid-3">
       <article>
-        <h2 style="font-size:1.5rem">Mustang Survival</h2>
+        <h2 class="head-sub">Mustang Survival</h2>
         <p>Seit fast <strong>60 Jahren</strong> führend in maritimer Schutz- und Sicherheitstechnologie für Militär, Behörden und kommerzielle Betreiber. Produkte werden in <strong>Nordamerika</strong> gefertigt, getestet und validiert.</p>
       </article>
       <article>
-        <h2 style="font-size:1.5rem">Mission-Fokus</h2>
+        <h2 class="head-sub">Mission-Fokus</h2>
         <p>Taktische Trockenanzüge, Rettungswesten, Flotationssysteme, Aviation-Rescue-Lösungen – entwickelt für extreme Bedingungen.</p>
       </article>
       <article>
-        <h2 style="font-size:1.5rem">Einsatzvalidiert</h2>
+        <h2 class="head-sub">Einsatzvalidiert</h2>
         <p>Über 30 Jahre Co-Entwicklung mit U.S. Navy &amp; Coast Guard.</p>
         <p>Technologien basierend auf realen Einsatzszenarien weltweit.</p>
       </article>
@@ -56,7 +56,7 @@ const fakten = [
 
   <section class="cta-band">
     <div class="cta-media" aria-hidden="true"><Pic src={img('bilder/mustang-survival-parallax.png')} sizes="100vw" /></div>
-    <div class="container cta-inner"><h2 style="color:#fff;margin:0">Protecting those who protect us.</h2></div>
+    <div class="container cta-inner"><h2 class="claim">Protecting those who protect us.</h2></div>
   </section>
 
   <section class="section section-tint">
@@ -73,8 +73,8 @@ const fakten = [
 
   <section class="section">
     <div class="container">
-      <div class="media-frame" style="margin-bottom:3.5rem">
-        <video controls loop playsinline preload="metadata" src={url('/videos/mustang-survival-marine.mp4')}></video>
+      <div class="media-frame mb-xl">
+        <video controls loop playsinline preload="none" src={url('/videos/mustang-survival-marine.mp4')} poster={url('/posters/mustang-survival-marine.jpg')}></video>
       </div>
       <div class="grid grid-3">
         {fakten.map((f) => (
@@ -102,8 +102,8 @@ const fakten = [
 
   <section class="section">
     <div class="container narrow">
-      <p class="eyebrow">Marine, Behörden, Offshore-Betreiber und Industrie</p>
       <h2>Sicherheits- und Rettungssysteme auf See</h2>
+      <p class="kicker">Marine, Behörden, Offshore-Betreiber und Industrie</p>
       <p class="lead">Mustang Survival ist seit sechs Jahrzehnten führend in der Entwicklung taktischer, industrieller und behördlicher Sicherheits- und Rettungssysteme auf See. Die Produkte werden in <strong>Kanada, den USA und UK</strong> gefertigt und erfüllen höchste Anforderungen an Robustheit, Ergonomie, Zertifizierung und Mission-Readiness.</p>
       <p class="lead">Broxe unterstützt europäische Kunden – Marine, Behörden, Offshore-Betreiber und Industrie – bei Auswahl, Integration und operativer Anwendung dieser Systeme.</p>
     </div>
@@ -112,8 +112,8 @@ const fakten = [
   <section class="section section-dark">
     <div class="container split">
       <div>
-        <p class="eyebrow">Offizieller Vertriebspartner</p>
         <h2>Broxe ist offizieller Vertriebspartner für Mustang Survival Defence &amp; Professional Gear.</h2>
+        <p class="kicker">Offizieller Vertriebspartner</p>
         <p>Wir verbinden technisches Know-how, Zertifizierungsverständnis und operative Erfahrung zur Integration in bestehende Flotten- und Einsatzkonzepte.</p>
       </div>
       <Pic src={img('bilder/mustang-survival-vertriebspartner.png')} />

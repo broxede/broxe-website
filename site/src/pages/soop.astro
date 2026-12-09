@@ -9,10 +9,10 @@ import { img, CONTACT } from '../lib/site';
   <Hero eyebrow="Was ist Soop?" title="Soop" image={img('bilder/wasser.jpg')} small />
 
   <section class="section">
-    <div class="container split" style="align-items:start">
+    <div class="container split split-top">
       <div>
-        <p class="lead" style="color:var(--ink)">SOOP ist eine Helmholtz-Innovationsplattform, deren Name und Vision für „Shaping an Ocean Of Possibilities“ steht. Die drei Helmholtz-Zentren GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel, das Alfred-Wegener-Institut, Helmholtz-Zentrum für Polar- und Meeresforschung (AWI), und das Helmholtz-Zentrum Hereon arbeiten gemeinsam auf Augenhöhe mit Gesellschaft und Wirtschaft am Aufbau nachhaltiger Meeresbeobachtungsstrukturen global im wachsenden Markt der New Blue Economy.</p>
-        <div style="display:flex;gap:2rem;align-items:center;margin-top:2rem">
+        <p class="lead lead-ink">SOOP ist eine Helmholtz-Innovationsplattform, deren Name und Vision für „Shaping an Ocean Of Possibilities“ steht. Die drei Helmholtz-Zentren GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel, das Alfred-Wegener-Institut, Helmholtz-Zentrum für Polar- und Meeresforschung (AWI), und das Helmholtz-Zentrum Hereon arbeiten gemeinsam auf Augenhöhe mit Gesellschaft und Wirtschaft am Aufbau nachhaltiger Meeresbeobachtungsstrukturen global im wachsenden Markt der New Blue Economy.</p>
+        <div class="mt-l">
           <Pic src={img('logos/logo-soop.svg')} alt="Soop" class="soop-logo" />
         </div>
       </div>
@@ -28,8 +28,8 @@ import { img, CONTACT } from '../lib/site';
   <section class="section section-sea">
     <div class="container split">
       <div>
-        <p class="eyebrow">TWL-KIT</p>
         <h2>YOUR HARBOUR. YOUR DATA. IN REAL TIME.</h2>
+        <p class="kicker">TWL-KIT</p>
         <p><em>TEMPERATURE &amp; WATER LEVEL SENSOR KIT</em><br /><strong>MEASURE CHANGES IN SEA LEVEL AND SEAWATER TEMPERATURE WITH PRECISION.</strong></p>
         <h3><strong>WHAT</strong></h3>
         <p>A compact tide gauge for measuring sea level changes, equipped with a seawater temperature sensor.</p>
@@ -43,14 +43,10 @@ import { img, CONTACT } from '../lib/site';
           <li>Online data visualization platform</li>
           <li>Easy adaptation for different sensor units</li>
         </ul>
-        <p style="margin-top:2rem"><a class="btn" href={`mailto:${CONTACT.email}`}>Request now</a></p>
+        <p class="mt-l"><a class="btn" href={`mailto:${CONTACT.email}`}>Request now</a></p>
       </div>
       <Pic src={img('bilder/soop-produkt.png')} alt="TWL-KIT" class="contain" />
     </div>
   </section>
 </Base>
 
-<style>
-  :global(.soop-logo) { max-width: 180px; height: auto; }
-  :global(.split img.contain) { aspect-ratio: auto; object-fit: contain; }
-</style>

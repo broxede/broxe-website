@@ -103,6 +103,10 @@ const current = Astro.url.pathname.replace(/\/$/, '');
     </footer>
 
     <script>
+      // Bewegung reduzieren: Hintergrundvideos anhalten, wenn das System es wünscht
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll<HTMLVideoElement>('video[autoplay]').forEach((v) => { v.pause(); v.removeAttribute('autoplay'); });
+      }
       const btn = document.querySelector<HTMLButtonElement>('.nav-toggle');
       const nav = document.getElementById('site-nav');
       btn?.addEventListener('click', () => {

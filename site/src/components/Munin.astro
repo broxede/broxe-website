@@ -25,7 +25,7 @@ const { t } = Astro.props;
 ---
 <Hero eyebrow={t.eyebrow} title={t.h1} lead={t.lead} video="/videos/munin-2-0-pro.mp4" />
 
-<section class="section" style="padding-bottom:0">
+<section class="section section-flush">
   <div class="container features">
     {t.facts.map((f) => <div><h2>{f.title}</h2><p>{f.text}</p></div>)}
   </div>
@@ -33,19 +33,17 @@ const { t } = Astro.props;
 
 <section class="section">
   <div class="container">
-    <h2 style="text-align:center;margin-bottom:3.5rem">{t.claim}</h2>
+    <h2 class="head-center">{t.claim}</h2>
     <div class="grid grid-2">
       {t.groups.map((g) => (
         <article class="card">
-          <p class="eyebrow">{g.eyebrow}</p>
-          <h2 style="font-size:1.45rem">{g.title}</h2>
-          <ul class="checklist">{g.items.map((i) => <li><h3 style="font-size:1rem;font-weight:550;margin:0;color:var(--ink)">{i}</h3></li>)}</ul>
+          <h2 class="head-tile"><span class="head-label">{g.eyebrow}</span> {g.title}</h2>
+          <ul class="checklist">{g.items.map((i) => <li><h3>{i}</h3></li>)}</ul>
         </article>
       ))}
-      <article class="card section-sea" style="background:var(--sea)">
-        <p class="eyebrow">{t.compliance.eyebrow}</p>
-        <h2 style="font-size:1.45rem">{t.compliance.title}</h2>
-        {t.compliance.items.map((i) => <p style="margin:.2rem 0;font-weight:600">{i}</p>)}
+      <article class="card card-sea">
+        <h2 class="head-tile"><span class="head-label">{t.compliance.eyebrow}</span> {t.compliance.title}</h2>
+        {t.compliance.items.map((i) => <p class="cert-line">{i}</p>)}
       </article>
     </div>
   </div>
@@ -60,20 +58,20 @@ const { t } = Astro.props;
 <section class="section">
   <div class="container split">
     <div>
-      <p class="eyebrow">{t.overviewEyebrow}</p>
       <h2>{t.overviewTitle}</h2>
+      <p class="kicker">{t.overviewEyebrow}</p>
       <p>{t.overviewText}</p>
     </div>
     <div class="media-frame">
-      <video autoplay muted loop playsinline preload="metadata" src={url('/videos/munin-2-0-pro.mp4')} aria-hidden="true"></video>
+      <video autoplay muted loop playsinline preload="metadata" src={url('/videos/munin-2-0-pro.mp4')} poster={url('/posters/munin-2-0-pro.jpg')} aria-hidden="true"></video>
     </div>
   </div>
 </section>
 
 <section class="section section-dark">
   <div class="container narrow">
-    <p class="eyebrow">{t.distEyebrow}</p>
     <h2>{t.distTitle}</h2>
+    <p class="kicker">{t.distEyebrow}</p>
     <p>{t.distText}</p>
   </div>
 </section>

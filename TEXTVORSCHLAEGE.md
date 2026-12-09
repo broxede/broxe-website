@@ -2,7 +2,7 @@
 
 Stand: 09.12.2026.
 
-**Übernommen am 09.12.2026** (Freigabe Lorenz): Tippfehler, Widersprüche und Gedankenstriche auf allen Seiten außer Impressum und Datenschutz, ohne Wörter zu streichen. Konkret: rund 40 Gedankenstriche durch Punkt, Komma oder Doppelpunkt ersetzt; „Produkt für“ → „Produkte für“; fehlendes Leerzeichen „Militär,entwickelt“; „More Infomations“ → „More information“; „Über Uns“ → „Über uns“; „Broxe GmbH & Co.“ → „Broxe GmbH & Co. KG“; „Professionelle Maritime“ → „Professionelle maritime“; Mustang einheitlich „fast 60 Jahre“ (DE und EN); Fertigung einheitlich „Kanada, den USA und Großbritannien“.
+**Übernommen am 09.12.2026** (Freigabe Lorenz): Tippfehler, Widersprüche und Gedankenstriche auf allen Seiten außer Impressum und Datenschutz, ohne Wörter zu streichen. Konkret: 56 Gedankenstriche (inklusive Seitentitel und als Gedankenstrich genutzte Bindestriche) durch Punkt, Komma oder Doppelpunkt ersetzt; „Produkt für“ → „Produkte für“; fehlendes Leerzeichen „Militär,entwickelt“; „More Infomations“ → „More information“; „Über Uns“ → „Über uns“; „Broxe GmbH & Co.“ → „Broxe GmbH & Co. KG“; „Professionelle Maritime“ → „Professionelle maritime“; Mustang einheitlich „fast 60 Jahre“ (DE und EN); Fertigung einheitlich „Kanada, den USA und Großbritannien“.
 Die Markierungen **[übernommen]** bzw. **[teilweise übernommen]** stehen an den Punkten unten. Alles ohne Markierung ist offen und wird mit Lorenz Seite für Seite entschieden.
 Impressum und Datenschutz sind bewusst ausgenommen.
 

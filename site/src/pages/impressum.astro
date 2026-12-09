@@ -3,6 +3,6 @@ import Base from '../layouts/Base.astro';
 import { legalHtml } from '../lib/legal';
 const html = legalHtml('impressum');
 ---
-<Base title="Impressum" lang="de">
+<Base title="Impressum" description="Impressum der Broxe GmbH & Co. KG, Haart 224, 24539 Neumünster." lang="de">
   <article class="container prose" set:html={html} />
 </Base>

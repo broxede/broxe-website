@@ -7,9 +7,9 @@ import Steps from '../components/Steps.astro';
 import { img, url, CONTACT } from '../lib/site';
 // Texte 1:1 aus content/mustang-survival.md (broxe@broxe.de -> info@broxe.de)
 const loesungen = [
-  { img: 'bilder/mustang-survival-sentinel-tactical-defence.jpg', title: 'Tactical & Defence Solutions', items: ['Sentinel™ Tactical Dry Suits', 'RATIS™ SOF Life Preserver Units', 'MASS-zertifizierte Anzüge', 'GORE-TEX® PYRAD® Technologie'] },
-  { img: 'bilder/mustang-survival-aviation-rescue.png', title: 'Aviation & Rescue Systems', items: ['Air-Crew Survival Gear', 'Feuerresistente, NATO-konforme Systeme', 'Speziallösungen für SAR & Naval Aviation'] },
-  { img: 'bilder/mustang-survival-sentinel-commercial-maritime.jpg', title: 'Commercial & Government Maritime', items: ['USCG-zertifizierte Work Vests', 'Industrial Immersion Suits', 'SOLAS Approved Equipment'] },
+  { img: 'bilder/mustang-survival-sentinel-tactical-defence.jpg', alt: 'Taktischer Trockenanzug Sentinel von Mustang Survival', title: 'Tactical & Defence Solutions', items: ['Sentinel™ Tactical Dry Suits', 'RATIS™ SOF Life Preserver Units', 'MASS-zertifizierte Anzüge', 'GORE-TEX® PYRAD® Technologie'] },
+  { img: 'bilder/mustang-survival-aviation-rescue.png', alt: 'Rettungsausrüstung für Luftfahrt-Crews von Mustang Survival', title: 'Aviation & Rescue Systems', items: ['Air-Crew Survival Gear', 'Feuerresistente, NATO-konforme Systeme', 'Speziallösungen für SAR & Naval Aviation'] },
+  { img: 'bilder/mustang-survival-sentinel-commercial-maritime.jpg', alt: 'Arbeitsschutz-Ausrüstung von Mustang Survival für die Berufsschifffahrt', title: 'Commercial & Government Maritime', items: ['USCG-zertifizierte Work Vests', 'Industrial Immersion Suits', 'SOLAS Approved Equipment'] },
 ];
 const fakten = [
   { title: 'Warum Mustang Survival?', items: ['Field-proven seit 1967', 'Berry & TAA compliant', 'Forschung & Testung im Mustang Waterlife Lab'] },
@@ -19,7 +19,7 @@ const fakten = [
   { title: 'Einsatzfelder & Zielgruppen:', items: ['Verteidigung & Marine', 'Küstenwache & SAR', 'Polizei, Feuerwehr, THW', 'Offshore-Wind, Hafenlogistik, Industrie'] },
 ];
 ---
-<Base title="Mustang Survival" lang="de">
+<Base title="Mustang Survival" description="Mustang Survival bei Broxe: Rettungswesten, Immersion Suits und Trockenanzüge für Marine, Behörden, SAR, Offshore und Berufsschifffahrt. SOLAS-, IMO- und USCG-zertifiziert." lang="de">
   <Hero
     eyebrow="Made for Missions: Mustang Survival & Broxe"
     title="Professionelle maritime Schutz- &amp; Rettungssysteme"
@@ -63,7 +63,7 @@ const fakten = [
     <div class="container grid grid-3">
       {loesungen.map((l) => (
         <article class="card">
-          <div class="card-media"><Pic src={img(l.img)} sizes="(min-width: 1000px) 33vw, 100vw" /></div>
+          <div class="card-media"><Pic src={img(l.img)} alt={l.alt} sizes="(min-width: 1000px) 33vw, 100vw" /></div>
           <h3>{l.title}</h3>
           <ul class="checklist">{l.items.map((i) => <li>{i}</li>)}</ul>
         </article>
@@ -116,7 +116,7 @@ const fakten = [
         <p class="kicker">Offizieller Vertriebspartner</p>
         <p>Wir verbinden technisches Know-how, Zertifizierungsverständnis und operative Erfahrung zur Integration in bestehende Flotten- und Einsatzkonzepte.</p>
       </div>
-      <Pic src={img('bilder/mustang-survival-vertriebspartner.png')} />
+      <Pic src={img('bilder/mustang-survival-vertriebspartner.png')} alt="Einsatzkräfte in taktischer Ausrüstung, Mustang-Survival-Logo" />
     </div>
   </section>
 

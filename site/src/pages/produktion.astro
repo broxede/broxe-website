@@ -7,7 +7,7 @@ import Steps from '../components/Steps.astro';
 import { img, url, CONTACT } from '../lib/site';
 // Texte 1:1 aus content/produktion.md
 ---
-<Base title="Produktion" lang="de">
+<Base title="Produktion" description="Eigenmarken und OEM-Auftragsfertigung für maritime Komponenten: Broxe entwickelt und fertigt in Norddeutschland, vom Prototyp bis zur Serie." lang="de">
   <Hero
     eyebrow="Qualität trifft maritimes Engineering"
     title="Produktion für Yachten und maritime Systeme"
@@ -23,7 +23,7 @@ import { img, url, CONTACT } from '../lib/site';
         <p class="kicker">Eigenmarken</p>
         <p class="lead">Als Hersteller mit maritimer DNA entwickeln und fertigen wir Premium-Komponenten für Yachten. Unsere Produkte entstehen in enger Zusammenarbeit mit führenden Werften und Designern: technisch präzise, ästhetisch durchdacht, verlässlich im Einsatz.</p>
       </div>
-      <Pic src={img('bilder/produktion-eigenfertigung.jpg')} />
+      <Pic src={img('bilder/produktion-eigenfertigung.jpg')} alt="Segelyacht mit zwei Personen an Bord auf ruhigem Wasser" />
     </div>
   </section>
 
@@ -36,7 +36,7 @@ import { img, url, CONTACT } from '../lib/site';
         <a class="link-more" href="https://cabindenmark.com/">CABIN DENMARK entdecken</a>
       </article>
       <article class="card">
-        <div class="card-media"><Pic src={img('bilder/produktion-entwicklung-design.webp')} sizes="(min-width: 1000px) 33vw, 100vw" /></div>
+        <div class="card-media"><Pic src={img('bilder/produktion-entwicklung-design.webp')} alt="Crew reinigt das Deck einer Regattayacht im Hafen" sizes="(min-width: 1000px) 33vw, 100vw" /></div>
         <h3>Entwicklung &amp; Design</h3>
         <p>Von der Idee bis zur Serienreife: Unsere interdisziplinären Teams entwickeln marktgerechte Produkte mit innovativer Technik und maritimer Robustheit.</p>
       </article>
@@ -87,7 +87,7 @@ import { img, url, CONTACT } from '../lib/site';
           <li>Hoher Design- &amp; Technikanspruch</li>
         </ul>
       </div>
-      <Pic src={img('bilder/produktion-schleifarbeiten.avif')} />
+      <Pic src={img('bilder/produktion-schleifarbeiten.avif')} alt="Handwerker schleift ein Holzbauteil in der Werkstatt" />
     </div>
   </section>
 

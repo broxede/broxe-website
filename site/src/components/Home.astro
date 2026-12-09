@@ -93,7 +93,7 @@ const partnerLogos = [
       </ul>
       {t.whyLink && <p class="mt-l"><a class="btn btn-ghost" href={url(t.whyLink.href)}>{t.whyLink.label}</a></p>}
     </div>
-    <Pic src={img('bilder/segelyacht-redcharlie-unsplash.jpg')} />
+    <Pic src={img('bilder/segelyacht-redcharlie-unsplash.jpg')} alt={t.alts?.yacht} />
   </div>
 </section>
 
@@ -104,7 +104,7 @@ const partnerLogos = [
       {partnerLogos.map(([src, alt]) => <li><Pic src={img(src)} alt={alt} sizes="200px" /></li>)}
     </ul>
     <div class="split mt-xl">
-      <Pic src={img('bilder/segelboot-am-wind.jpg')} />
+      <Pic src={img('bilder/segelboot-am-wind.jpg')} alt={t.alts?.sail} />
       <div>
         <h3 class="head-sub">Soop</h3>
         <p class="lead">{t.soopText}</p>

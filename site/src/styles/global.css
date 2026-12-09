@@ -148,7 +148,7 @@ ul { padding-left: 1.2em; }
 .cert-line { margin: .2rem 0; font-weight: 600; }
 
 .brand-card .brand-logo { height: 64px; display: flex; align-items: center; margin-bottom: 1.4rem; }
-.brand-card .brand-logo img { max-height: 64px; width: auto; max-width: 220px; object-fit: contain; }
+.brand-card .brand-logo img { height: 56px; width: auto; max-width: 220px; object-fit: contain; }
 
 .checklist { list-style: none; padding: 0; display: grid; gap: .8rem; }
 .checklist li { padding-left: 2rem; position: relative; }
@@ -169,7 +169,7 @@ ul { padding-left: 1.2em; }
 
 .logo-wall { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; list-style: none; padding: 0; margin: 0; }
 .logo-wall li { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); height: 110px; display: grid; place-items: center; padding: 1.2rem; }
-.logo-wall img { max-height: 60px; width: auto; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: .8; transition: filter .2s, opacity .2s; }
+.logo-wall img { height: 56px; width: auto; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: .8; transition: filter .2s, opacity .2s; }
 .logo-wall li:hover img { filter: none; opacity: 1; }
 
 .media-frame { border-radius: var(--radius); overflow: hidden; background: var(--navy-deep); }

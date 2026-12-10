@@ -10,7 +10,7 @@ interface Props {
   /** Pfad der Seite in der anderen Sprache (falls vorhanden) */
   altPath?: string;
   /** zusätzliche schema.org-Daten (JSON-LD) dieser Seite */
-  jsonLd?: object;
+  jsonLd?: object | object[];
   /** Firmendaten (Organization) einbinden, standardmäßig auf den Startseiten */
   org?: boolean;
 }
@@ -18,7 +18,7 @@ const { title, description = '', lang = 'de', altPath, jsonLd, org } = Astro.pro
 const path = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '').replace(/\/$/, '') || '/';
 const canonical = abs(path);
 const fullTitle = path === '/' || path === '/en' ? title + ' | Broxe' : title + ' | Broxe GmbH & Co. KG';
-const ld = [ (org ?? (path === '/' || path === '/en')) ? organizationLd() : null, jsonLd ].filter(Boolean);
+const ld = [ (org ?? (path === '/' || path === '/en')) ? organizationLd() : null, ...(Array.isArray(jsonLd) ? jsonLd : [jsonLd]) ].filter(Boolean);
 const en = lang === 'en';
 const home = en ? '/en' : '/';
 

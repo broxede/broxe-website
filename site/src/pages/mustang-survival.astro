@@ -4,7 +4,7 @@ import Hero from '../components/Hero.astro';
 import Pic from '../components/Pic.astro';
 import Cta from '../components/Cta.astro';
 import Steps from '../components/Steps.astro';
-import { img, url, CONTACT } from '../lib/site';
+import { img, url, abs, CONTACT } from '../lib/site';
 // Texte 1:1 aus content/mustang-survival.md (broxe@broxe.de -> info@broxe.de)
 const loesungen = [
   { img: 'bilder/mustang-survival-sentinel-tactical-defence.jpg', alt: 'Taktischer Trockenanzug Sentinel von Mustang Survival', title: 'Tactical & Defence Solutions', items: ['Sentinel™ Tactical Dry Suits', 'RATIS™ SOF Life Preserver Units', 'MASS-zertifizierte Anzüge', 'GORE-TEX® PYRAD® Technologie'] },
@@ -18,8 +18,58 @@ const fakten = [
   { title: 'Anwendungsfelder', items: ['Marine, Spezialeinheiten', 'Polizei & Grenzschutz', 'Offshore & Werften', 'BOS & SAR-Organisationen'] },
   { title: 'Einsatzfelder & Zielgruppen:', items: ['Verteidigung & Marine', 'Küstenwache & SAR', 'Polizei, Feuerwehr, THW', 'Offshore-Wind, Hafenlogistik, Industrie'] },
 ];
+// Bereich Berufsschifffahrt & Offshore (Entwurf 10.12.2026, Texte zur Freigabe bei Lorenz).
+// Bewusst ohne Modelle und Preise: Informationsseite, Projektpreise auf Anfrage.
+const commercial = {
+  title: 'Berufsschifffahrt & Offshore',
+  lead: 'Broxe liefert Rettungs- und Schutzausrüstung von Mustang Survival an Reedereien, Offshore-Wind, Häfen, Lotsen, Fähren, Fischerei und Behördenboote in Deutschland und der EU. Wir beraten zu Einsatz und Zulassung und erstellen ein Angebot für Ihr Projekt.',
+  kategorien: [
+    { title: 'Überlebensanzüge (Immersion Suits)', zweck: 'Für die Crew beim Verlassen des Schiffs. Schützen vor Unterkühlung im kalten Wasser und halten die Person an der Oberfläche.', fuer: 'Reedereien, Fähren, Offshore-Plattformen und Versorgungsschiffe' },
+    { title: 'Rettungsanzüge für Einsatzkräfte', zweck: 'Für ausgebildete Retter bei Eis- und Kaltwasserrettung. Kein Überlebensanzug für die Crew an Bord.', fuer: 'Feuerwehr, DLRG, Wasserwacht, THW und Behörden' },
+    { title: 'Rettungswesten und Arbeitswesten', zweck: 'Für den täglichen Einsatz an Deck, im Hafen und auf Arbeitsbooten. Als Feststoff- oder aufblasbare Ausführung.', fuer: 'Hafenbetriebe, Lotsen, Fischerei und Werften' },
+    { title: 'Flotations- und Kälteschutzkleidung', zweck: 'Jacken und Overalls mit eingebautem Auftrieb für Arbeiten an Deck bei Kälte, Wind und Nässe.', fuer: 'Offshore-Wind, Fischerei und Arbeitsboote' },
+  ],
+  auswahl: [
+    ['Schiff verlassen im Notfall, kaltes Wasser', 'Überlebensanzug', 'Zulassung für Schiffstyp und Flagge, Größen für die ganze Crew'],
+    ['Übersetzen zu Offshore-Anlagen', 'Überlebensanzug oder Flotationskleidung', 'Vorgaben des Betreibers, Bewegungsfreiheit beim Übersteigen'],
+    ['Eis- und Kaltwasserrettung', 'Rettungsanzug für Einsatzkräfte', 'Ausbildung der Retter, Auftrieb, Schutz bei langem Aufenthalt im Wasser'],
+    ['Arbeiten an Deck und im Hafen', 'Arbeitsweste oder Rettungsweste', 'Tragekomfort über die ganze Schicht, Wartung bei aufblasbaren Westen'],
+    ['Arbeiten an Deck bei Kälte', 'Flotations- und Kälteschutzkleidung', 'Auftrieb und Wärme in einem Kleidungsstück'],
+  ],
+  faq: [
+    { q: 'Was ist der Unterschied zwischen einem Überlebensanzug und einem Rettungsanzug?', a: 'Ein Überlebensanzug (Immersion Suit) gehört zur Rettungsausrüstung an Bord und schützt die Crew, wenn sie das Schiff verlassen muss. Ein Rettungsanzug ist Einsatzkleidung für ausgebildete Retter, zum Beispiel bei der Eisrettung. Er ersetzt keinen Überlebensanzug an Bord.' },
+    { q: 'Welche Zulassungen haben die Produkte von Mustang Survival?', a: 'Je nach Produkt sind die Ausrüstungen unter anderem nach SOLAS, IMO und USCG zugelassen. Welche Zulassung für Ihren Einsatz und Ihre Flagge nötig ist, klären wir im Projekt.' },
+    { q: 'Wie oft muss die Ausrüstung geprüft werden?', a: 'Die Intervalle richten sich nach Herstellerangaben, Flaggenstaat und Betreiber. Aufblasbare Rettungswesten werden in der Regel jährlich gewartet. Wir nennen Ihnen die Vorgaben für Ihre Ausrüstung.' },
+    { q: 'Gibt es Größen für die ganze Crew?', a: 'Ja. Für Überlebensanzüge und Westen gibt es verschiedene Größen. Wir stellen die Größen passend zu Ihrer Crew zusammen.' },
+    { q: 'Was kostet die Ausrüstung?', a: 'Wir arbeiten mit Projektpreisen. Sie richten sich nach Menge, Ausführung und Zulassung. Schreiben Sie uns, wir erstellen ein Angebot.' },
+    { q: 'Liefert Broxe auch an Behörden und für Ausschreibungen?', a: 'Ja. Wir liefern an Behörden, Einsatzorganisationen und Unternehmen und unterstützen bei der Auswahl für Ausschreibungen.' },
+    { q: 'Wie läuft eine Anfrage ab?', a: 'Sie schreiben uns Einsatz, Anzahl und gewünschten Liefertermin an info@broxe.de. Wir melden uns mit Rückfragen zur Zulassung und schicken Ihnen ein Angebot.' },
+  ],
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: commercial.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const serviceLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Mustang Survival für Berufsschifffahrt und Offshore: Beratung und Vertrieb in Deutschland',
+  serviceType: 'Vertrieb und Beratung für maritime Rettungs- und Schutzausrüstung',
+  provider: { '@id': abs('/') + '#organization', '@type': 'Organization', name: 'Broxe GmbH & Co. KG', email: CONTACT.email, telephone: '+49 40 558225661' },
+  brand: { '@type': 'Brand', name: 'Mustang Survival' },
+  areaServed: ['DE', 'EU'],
+  audience: { '@type': 'BusinessAudience', audienceType: 'Reedereien, Offshore-Wind, Häfen, Lotsen, Fähren, Fischerei, Behörden, Einsatzorganisationen' },
+  url: abs('/mustang-survival'),
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Produktbereiche',
+    itemListElement: commercial.kategorien.map((k) => ({ '@type': 'Offer', description: 'Projektpreis auf Anfrage', itemOffered: { '@type': 'Service', name: k.title, description: k.zweck } })),
+  },
+};
 ---
-<Base title="Mustang Survival" description="Mustang Survival bei Broxe: Rettungswesten, Immersion Suits und Trockenanzüge für Marine, Behörden, SAR, Offshore und Berufsschifffahrt. SOLAS-, IMO- und USCG-zertifiziert." lang="de">
+<Base title="Mustang Survival" description="Mustang Survival für Berufsschifffahrt, Offshore und Behörden: Überlebensanzüge, Rettungsanzüge, Rettungs- und Arbeitswesten. Beratung und Vertrieb in Deutschland durch Broxe, Projektpreise auf Anfrage." lang="de" jsonLd={[faqLd, serviceLd]}>
   <Hero
     eyebrow="Made for Missions: Mustang Survival & Broxe"
     title="Professionelle maritime Schutz- &amp; Rettungssysteme"
@@ -27,6 +77,50 @@ const fakten = [
     video="/videos/mustang-survival-hintergrund.mp4"
     cta={{ label: 'Katalog anfordern', href: `mailto:${CONTACT.email}` }}
   />
+
+  <section class="section" id="berufsschifffahrt">
+    <div class="container">
+      <div class="split">
+        <div>
+          <h2>{commercial.title}</h2>
+          <p class="lead">{commercial.lead}</p>
+          <p><a class="btn" href={`mailto:${CONTACT.email}?subject=${encodeURIComponent('Projektanfrage Mustang Survival')}`}>Projekt anfragen</a></p>
+        </div>
+        <Pic src={img('bilder/mustang-survival-sentinel-commercial-maritime.jpg')} alt="Einsatzkräfte in Trockenanzügen von Mustang Survival bei einer Wasserrettung" />
+      </div>
+
+      <h3 class="head-sub mt-xl">Produktbereiche</h3>
+      <div class="grid grid-2">
+        {commercial.kategorien.map((k) => (
+          <article class="card">
+            <h4>{k.title}</h4>
+            <p>{k.zweck}</p>
+            <p class="muted"><strong>Für:</strong> {k.fuer}</p>
+          </article>
+        ))}
+      </div>
+      <p class="mt-l">Je nach Produkt sind die Ausrüstungen unter anderem nach SOLAS, IMO und USCG zugelassen. Welche Zulassung für Ihren Einsatz und Ihre Flagge nötig ist, klären wir im Projekt.</p>
+
+      <h3 class="head-sub mt-xl">Welche Ausrüstung für welchen Einsatz?</h3>
+      <div class="table-wrap">
+        <table class="facts">
+          <thead><tr><th scope="col">Einsatz</th><th scope="col">Produktbereich</th><th scope="col">Worauf achten</th></tr></thead>
+          <tbody>{commercial.auswahl.map(([e, k, w]) => <tr><th scope="row">{e}</th><td>{k}</td><td>{w}</td></tr>)}</tbody>
+        </table>
+      </div>
+
+      <h3 class="head-sub mt-xl">Häufige Fragen</h3>
+      <div class="faq">
+        {commercial.faq.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p class="mt-l"><strong>Projektpreise auf Anfrage.</strong> Schreiben Sie uns Einsatz, Anzahl und Liefertermin an <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> oder rufen Sie an: <a href={CONTACT.tel}>{CONTACT.phone}</a>.</p>
+    </div>
+  </section>
 
   <section class="section section-flush">
     <div class="container features">

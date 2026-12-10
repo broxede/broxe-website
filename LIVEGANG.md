@@ -25,8 +25,9 @@ Stand 10.12.2026. Vorbereitet, **nichts davon ist umgestellt.** Die Vorschau ble
    `const SITE = 'https://broxe.de';` und `const BASE = '';`
    Damit stimmen canonical, Sitemap, hreflang, Open Graph, llms.txt und Weiterleitungen automatisch.
 3. **CNAME-Datei anlegen:** `site/public/CNAME` mit dem Inhalt `broxe.de`.
-4. **Sperre aufheben:** in `site/src/lib/site.ts` `export const INDEXABLE = true;`
-   (entfernt noindex und schaltet robots.txt auf „Allow“ mit Sitemap-Hinweis).
+4. **Sperre:** hebt sich mit Schritt 2 von selbst auf. Sobald SITE auf `https://broxe.de` steht, entfällt noindex
+   und robots.txt schaltet auf „Allow“ mit Sitemap-Hinweis (Logik: `INDEXABLE` in `site/src/lib/site.ts`).
+   Nach dem Build kurz prüfen: In `site/dist/index.html` steht kein `noindex` mehr.
 5. **Build, Commit, Push** → GitHub Actions veröffentlicht.
 6. **GitHub:** Repo broxede/broxe-website → Settings → Pages → Custom domain `broxe.de` eintragen.
    Für mehr Sicherheit vorher unter Organisation broxede → Settings → Pages die Domain verifizieren (TXT-Eintrag `_github-pages-challenge-broxede`).

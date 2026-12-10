@@ -74,3 +74,9 @@ Stand: 09.12.2026, erste Astro-Version (Vorschau unter https://broxede.github.io
 - GMM: „Jetzt anfragen“ / „Request now“ führt auf DE und EN an info@broxe.de (der Link zu gmm-yacht.de ist entfernt).
 - Zu prüfen: `assets/bilder/produktion-entwicklung-design.webp` (Original-Dateiname „eco_ph_max_ranchi“) wird auf /produktion und /uber-uns gezeigt.
   Falls das ein Ecoworks-Foto ist, bitte Bescheid geben, dann tausche ich es aus.
+
+## Livegang (vorbereitet am 10.12.2026)
+
+- Schritte, DNS-Befund und Rückweg: `LIVEGANG.md`.
+- Rechtstexte als Entwurf: `ENTWURF-impressum.md`, `ENTWURF-datenschutz.md` (nicht eingebaut, [OFFEN]-Punkte klären).
+- Weiterleitungen alt → neu: `redirects/weiterleitungen.md`; Sonderfälle in `site/astro.config.mjs` eingerichtet.

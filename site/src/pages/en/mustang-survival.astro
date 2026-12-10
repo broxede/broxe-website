@@ -1,0 +1,222 @@
+---
+import Base from '../../layouts/Base.astro';
+import Hero from '../../components/Hero.astro';
+import Pic from '../../components/Pic.astro';
+import Cta from '../../components/Cta.astro';
+import Steps from '../../components/Steps.astro';
+import { img, url, abs, CONTACT } from '../../lib/site';
+// Englische Fassung der deutschen Mustang-Seite (10.12.2026)
+const loesungen = [
+  { img: 'bilder/mustang-survival-sentinel-tactical-defence.jpg', alt: 'Sentinel tactical dry suit by Mustang Survival', title: 'Tactical & Defence Solutions', items: ['Sentinel™ Tactical Dry Suits', 'RATIS™ SOF Life Preserver Units', 'MASS-certified suits', 'GORE-TEX® PYRAD® technology'] },
+  { img: 'bilder/mustang-survival-aviation-rescue.png', alt: 'Aviation crew survival equipment by Mustang Survival', title: 'Aviation & Rescue Systems', items: ['Air-Crew Survival Gear', 'Fire-resistant, NATO-compliant systems', 'Special solutions for SAR & naval aviation'] },
+  { img: 'bilder/mustang-survival-sentinel-commercial-maritime.jpg', alt: 'Mustang Survival protective equipment for commercial marine use', title: 'Commercial & Government Maritime', items: ['USCG-certified work vests', 'Industrial Immersion Suits', 'SOLAS Approved Equipment'] },
+];
+const fakten = [
+  { title: 'Why Mustang Survival?', items: ['Field-proven since 1967', 'Berry & TAA compliant', 'Research & testing in the Mustang Waterlife Lab'] },
+  { title: 'Key technologies', items: ['Rapid Repair Technology™', 'Mobility Based Sizing™', 'Integrated Hypothermia Protection'] },
+  { title: 'Certifications', items: ['SOLAS, IMO, USCG', 'NATO/NSN-L listed', 'Industry and government standards'] },
+  { title: 'Applications', items: ['Navy, special forces', 'Police & border protection', 'Offshore & shipyards', 'Emergency services & SAR organisations'] },
+  { title: 'Fields of use & target groups', items: ['Defence & navy', 'Coast guard & SAR', 'Police, fire brigades, civil protection', 'Offshore wind, port logistics, industry'] },
+];
+// Commercial marine & offshore (draft 10.12.2026). No models, no prices: project prices on request.
+const commercial = {
+  title: 'Commercial Marine & Offshore',
+  lead: 'Broxe supplies rescue and protective equipment from Mustang Survival to shipping companies, offshore wind, ports, pilots, ferries, fishing and government vessels in Germany and the EU. We advise on use and approvals and prepare a quote for your project.',
+  kategorien: [
+    { title: 'Immersion suits', zweck: 'For the crew when abandoning ship. They protect against hypothermia in cold water and keep the wearer afloat.', fuer: 'Shipping companies, ferries, offshore platforms and supply vessels' },
+    { title: 'Rescue suits for responders', zweck: 'For trained rescuers in ice and cold water rescue. Not an immersion suit for the crew on board.', fuer: 'Fire brigades, water rescue services, civil protection and authorities' },
+    { title: 'Life jackets and work vests', zweck: 'For daily use on deck, in port and on workboats. Available as foam or inflatable versions.', fuer: 'Port operators, pilots, fishing and shipyards' },
+    { title: 'Flotation and cold-weather clothing', zweck: 'Jackets and coveralls with built-in buoyancy for work on deck in cold, wind and wet conditions.', fuer: 'Offshore wind, fishing and workboats' },
+  ],
+  auswahl: [
+    ['Abandoning ship in an emergency, cold water', 'Immersion suit', 'Approval for vessel type and flag, sizes for the whole crew'],
+    ['Transfers to offshore installations', 'Immersion suit or flotation clothing', 'Operator requirements, freedom of movement when stepping across'],
+    ['Ice and cold water rescue', 'Rescue suit for responders', 'Rescuer training, buoyancy, protection during long periods in the water'],
+    ['Work on deck and in port', 'Work vest or life jacket', 'Comfort for a full shift, servicing of inflatable vests'],
+    ['Work on deck in the cold', 'Flotation and cold-weather clothing', 'Buoyancy and warmth in one garment'],
+  ],
+  faq: [
+    { q: 'What is the difference between an immersion suit and a rescue suit?', a: 'An immersion suit is part of the life-saving equipment on board and protects the crew when they have to abandon ship. A rescue suit is operational clothing for trained rescuers, for example in ice rescue. It does not replace an immersion suit on board.' },
+    { q: 'Which approvals do Mustang Survival products have?', a: 'Depending on the product, the equipment is approved to SOLAS, IMO and USCG, among others. We clarify which approval your use and flag require as part of the project.' },
+    { q: 'Are there sizes for the whole crew?', a: 'Yes. Immersion suits and vests come in different sizes. We put together the sizes to match your crew.' },
+    { q: 'What does the equipment cost?', a: 'We work with project prices based on quantity, version and approval. Write to us and we will prepare a quote.' },
+    { q: 'Does Broxe supply authorities and public tenders?', a: 'Yes. We supply authorities, emergency services and companies and support the selection for public tenders.' },
+    { q: 'How does an inquiry work?', a: 'Send us the intended use, quantity and desired delivery date at info@broxe.de. We will get back to you with questions on approvals and send you a quote.' },
+  ],
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: commercial.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+const serviceLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Mustang Survival for commercial marine and offshore: advice and distribution in Germany',
+  serviceType: 'Distribution and advice for maritime rescue and protective equipment',
+  provider: { '@id': abs('/') + '#organization', '@type': 'Organization', name: 'Broxe GmbH & Co. KG', email: CONTACT.email, telephone: '+49 40 558225661' },
+  brand: { '@type': 'Brand', name: 'Mustang Survival' },
+  areaServed: ['DE', 'EU'],
+  audience: { '@type': 'BusinessAudience', audienceType: 'Shipping companies, offshore wind, ports, pilots, ferries, fishing, authorities, emergency services' },
+  url: abs('/en/mustang-survival'),
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Product areas',
+    itemListElement: commercial.kategorien.map((k) => ({ '@type': 'Offer', description: 'Project price on request', itemOffered: { '@type': 'Service', name: k.title, description: k.zweck } })),
+  },
+};
+---
+<Base title="Mustang Survival" description="Mustang Survival for commercial marine, offshore and authorities: immersion suits, rescue suits, life jackets and work vests. Advice and distribution in Germany by Broxe, project prices on request." lang="en" altPath="/mustang-survival" jsonLd={[faqLd, serviceLd]}>
+  <Hero
+    eyebrow="Made for Missions: Mustang Survival & Broxe"
+    title="Professional maritime protection &amp; rescue systems"
+    lead="Safety, precision and trust for maritime professionals, responders and industrial operators."
+    video="/videos/mustang-survival-hintergrund.mp4"
+    cta={{ label: 'Request catalogue', href: `mailto:${CONTACT.email}` }}
+  />
+
+  <section class="section" id="berufsschifffahrt">
+    <div class="container">
+      <div class="split">
+        <div>
+          <h2>{commercial.title}</h2>
+          <p class="lead">{commercial.lead}</p>
+          <p><a class="btn" href={`mailto:${CONTACT.email}?subject=${encodeURIComponent('Project inquiry Mustang Survival')}`}>Request a project quote</a></p>
+        </div>
+        <Pic src={img('bilder/mustang-survival-sentinel-commercial-maritime.jpg')} alt="Responders in Mustang Survival dry suits during a water rescue" />
+      </div>
+
+      <h3 class="head-sub mt-xl">Product areas</h3>
+      <div class="grid grid-2">
+        {commercial.kategorien.map((k) => (
+          <article class="card">
+            <h4>{k.title}</h4>
+            <p>{k.zweck}</p>
+            <p class="muted"><strong>For:</strong> {k.fuer}</p>
+          </article>
+        ))}
+      </div>
+      <p class="mt-l">Depending on the product, the equipment is approved to SOLAS, IMO and USCG, among others. We clarify which approval your use and flag require as part of the project.</p>
+
+      <h3 class="head-sub mt-xl">Which equipment for which use?</h3>
+      <div class="table-wrap">
+        <table class="facts">
+          <thead><tr><th scope="col">Use</th><th scope="col">Product area</th><th scope="col">What to look for</th></tr></thead>
+          <tbody>{commercial.auswahl.map(([e, k, w]) => <tr><th scope="row">{e}</th><td>{k}</td><td>{w}</td></tr>)}</tbody>
+        </table>
+      </div>
+
+      <h3 class="head-sub mt-xl">Frequently asked questions</h3>
+      <div class="faq">
+        {commercial.faq.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p class="mt-l"><strong>Project prices on request.</strong> Send us the use, quantity and delivery date at <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> or call us: <a href={CONTACT.tel}>{CONTACT.phone}</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-flush">
+    <div class="container features">
+      <div><h2>Mission-ready Equipment</h2><p>Defence, Government &amp; Commercial Marine</p></div>
+      <div><h2>Certified</h2><p>to NATO/NSN, SOLAS, IMO &amp; USCG</p></div>
+      <div><h2>Official distribution partner</h2><p>of Mustang Survival</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-3">
+      <article>
+        <h2 class="head-sub">Mustang Survival</h2>
+        <p>A leader in maritime protection and safety technology for the military, authorities and commercial operators for almost <strong>60 years</strong>. Products are manufactured, tested and validated in <strong>Canada, the USA and the UK</strong>.</p>
+      </article>
+      <article>
+        <h2 class="head-sub">Mission focus</h2>
+        <p>Tactical dry suits, life jackets, flotation systems and aviation rescue solutions, developed for extreme conditions.</p>
+      </article>
+      <article>
+        <h2 class="head-sub">Field-validated</h2>
+        <p>More than 30 years of co-development with the U.S. Navy &amp; Coast Guard.</p>
+        <p>Technologies based on real deployment scenarios worldwide.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="cta-media" aria-hidden="true"><Pic src={img('bilder/mustang-survival-parallax.png')} sizes="100vw" /></div>
+    <div class="container cta-inner"><h2 class="claim">Protecting those who protect us.</h2></div>
+  </section>
+
+  <section class="section section-tint">
+    <div class="container grid grid-3">
+      {loesungen.map((l) => (
+        <article class="card">
+          <div class="card-media"><Pic src={img(l.img)} alt={l.alt} sizes="(min-width: 1000px) 33vw, 100vw" /></div>
+          <h3>{l.title}</h3>
+          <ul class="checklist">{l.items.map((i) => <li>{i}</li>)}</ul>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="media-frame mb-xl">
+        <video controls loop playsinline preload="none" src={url('/videos/mustang-survival-marine.mp4')} poster={url('/posters/mustang-survival-marine.jpg')}></video>
+      </div>
+      <div class="grid grid-3">
+        {fakten.map((f) => (
+          <article class="card">
+            <h3>{f.title}</h3>
+            <ul class="checklist">{f.items.map((i) => <li>{i}</li>)}</ul>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint">
+    <div class="container">
+      <Steps
+        label="Step"
+        items={[
+          { title: 'Analysis & advice', text: 'Needs assessment for fleets, authorities & industrial operators.' },
+          { title: 'Product selection & system integration', text: 'Recommendations based on mission profile, certifications and risk analysis.' },
+          { title: 'Training & support', text: 'Briefing, training and after-sales service through Broxe & partner network.' },
+        ]}
+      />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <h2>Safety and rescue systems at sea</h2>
+      <p class="kicker">Navy, authorities, offshore operators and industry</p>
+      <p class="lead">For almost 60 years, Mustang Survival has led the development of tactical, industrial and government safety and rescue systems at sea. The products are manufactured in <strong>Canada, the USA and the UK</strong> and meet the highest demands for robustness, ergonomics, certification and mission readiness.</p>
+      <p class="lead">Broxe supports European customers, navies, authorities, offshore operators and industry, in selecting, integrating and operating these systems.</p>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container split">
+      <div>
+        <h2>Broxe is an official distribution partner for Mustang Survival Defence &amp; Professional Gear.</h2>
+        <p class="kicker">Official distribution partner</p>
+        <p>We combine technical know-how, an understanding of certification and operational experience for integration into existing fleet and mission concepts.</p>
+      </div>
+      <Pic src={img('bilder/mustang-survival-vertriebspartner.png')} alt="Responders in tactical equipment, Mustang Survival logo" />
+    </div>
+  </section>
+
+  <Cta
+    eyebrow="Request catalogue"
+    title="Ready for the mission?"
+    href={`mailto:${CONTACT.email}`}
+    text="Request the Mustang Survival catalogue 2025/26 now or get advice directly."
+    image={img('bilder/mustang-survival-cta.png')}
+  />
+</Base>

@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { url } from '../lib/site';
+import { url, CONTACT } from '../lib/site';
 interface Props {
   eyebrow?: string;
   title: string;
@@ -10,6 +10,8 @@ interface Props {
   image?: ImageMetadata;
 }
 const { eyebrow, title, href, text, image } = Astro.props;
+const en = /\/en(\/|$)/.test(Astro.url.pathname);
+const btnLabel = en ? 'Get in touch' : 'Kontakt aufnehmen';
 ---
 <section class="cta-band">
   {image && (
@@ -18,8 +20,14 @@ const { eyebrow, title, href, text, image } = Astro.props;
     </div>
   )}
   <div class="container cta-inner">
-    <h2><a href={url(href)}>{title}</a></h2>
+    <h2>{title}</h2>
     {eyebrow && <p class="kicker">{eyebrow}</p>}
     <p class="lead">{text}</p>
+    <p class="cta-actions"><a class="btn btn-light" href={url(href)}>{btnLabel}</a></p>
+    <p class="cta-contact">
+      <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+      <span aria-hidden="true">·</span>
+      <a href={CONTACT.tel}>{CONTACT.phone}</a>
+    </p>
   </div>
 </section>

@@ -30,12 +30,14 @@ export const CONTACT = {
 };
 
 /**
- * Sichtbarkeit für Suchmaschinen und KI-Crawler. EIN Schalter:
- * false = Vorschau gesperrt (noindex + robots.txt Disallow), true = freigegeben.
- * Die Adresse für canonical, Sitemap, Open Graph und llms.txt kommt aus
- * astro.config.mjs (site + base). Beim Livegang dort auf https://broxe.de und base '/' umstellen.
+ * Sichtbarkeit für Suchmaschinen und KI-Crawler. EIN Schalter, und zwar die Adresse:
+ * Freigegeben ist die Seite nur, wenn SITE in astro.config.mjs auf die Live-Adresse zeigt.
+ * Jede andere Adresse (Vorschau auf github.io, lokal) bleibt gesperrt (noindex + robots.txt Disallow).
+ * Beim Livegang reicht es deshalb, in astro.config.mjs SITE und BASE umzustellen. So kann die
+ * Live-Seite nicht versehentlich mit noindex online gehen und die Vorschau nicht versehentlich offen sein.
  */
-export const INDEXABLE = false;
+const LIVE_HOSTS = ['broxe.de', 'www.broxe.de'];
+export const INDEXABLE = LIVE_HOSTS.includes(new URL(import.meta.env.SITE ?? 'http://localhost').hostname);
 
 /** Absolute URL zur Seite, z. B. abs('/produktion') -> https://broxe.de/produktion */
 export function abs(path = '/'): string {

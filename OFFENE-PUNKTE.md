@@ -52,10 +52,14 @@ Stand: 09.12.2026, erste Astro-Version (Vorschau unter https://broxede.github.io
 ## Technik / vor dem Livegang
 
 - Vorschau ist gesperrt für Suchmaschinen (`noindex, nofollow` in jeder Seite, `robots.txt` mit `Disallow: /`).
-  Für den Livegang entfernen und `site`/`base` in `site/astro.config.mjs` auf https://broxe.de umstellen.
+  Die Sperre hängt an der Adresse: Sie hebt sich von selbst auf, sobald SITE/BASE in `site/astro.config.mjs`
+  auf https://broxe.de umgestellt sind (siehe `LIVEGANG.md`).
 - Weiterleitungen (301) aus `redirects/alte-urls.txt` einrichten, sobald Domain und Hosting feststehen.
-- Videos werden unverändert ausgeliefert (u. a. `mustang-survival-marine.mp4` mit 39 MB, Hero-Video Mustang 13 MB).
-  Für schnellere Ladezeiten neu komprimieren. Posterbilder sind inzwischen vorhanden.
+- Videos: Die Seite liefert verkleinerte Web-Fassungen aus `site/public/videos` aus (zusammen rund 26 MB statt 54 MB,
+  Hintergrundvideos ohne Tonspur), erzeugt mit `site/scripts/compress-videos.sh`. Die Originale in `assets/videos`
+  bleiben unverändert. Hintergrundvideos haben einen Pause-Knopf. Posterbilder sind vorhanden.
+- MUNIN-Video: Das Original ist ein Hochformat mit 470 px Breite. Im breiten Hero wirkt es unscharf.
+  Besseres Material bei OdinsGuard anfragen oder im Hero ein Standbild zeigen.
 - Schriften: Die Vorschau nutzt Systemschriften. Hausschrift von Broxe klären.
 - Kein Kontaktformular, alle Anfragen laufen über mailto:info@broxe.de.
 - Bilder haben noch keine Alt-Texte (im Original ebenfalls leer, siehe `assets/inventar.csv`).

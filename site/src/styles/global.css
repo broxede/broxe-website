@@ -109,6 +109,15 @@ ul { padding-left: 1.2em; }
 .hero .lead, .hero .kicker { color: var(--on-dark-muted); }
 .hero .btn:hover { background: var(--on-dark); color: var(--navy); }
 
+/* Pause-Knopf für automatisch laufende Videos (Hero und Medienrahmen) */
+.video-toggle { position: absolute; right: 1.25rem; bottom: 1.25rem; z-index: 1; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 1px solid var(--on-dark-line); border-radius: 50%; background: var(--scrim-flat); color: var(--on-dark); cursor: pointer; transition: background-color .2s; }
+.video-toggle[hidden] { display: none; }
+.video-toggle:hover { background: var(--navy); }
+.video-toggle:active { opacity: .8; }
+.video-toggle svg { width: 16px; height: 16px; fill: currentColor; }
+.video-toggle .icon-play, .video-toggle[data-state='paused'] .icon-pause { display: none; }
+.video-toggle[data-state='paused'] .icon-play { display: block; }
+
 /* Sections */
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
 .section-flush { padding-bottom: 0; }
@@ -153,7 +162,7 @@ ul { padding-left: 1.2em; }
 .checklist { list-style: none; padding: 0; display: grid; gap: .8rem; }
 .checklist li { padding-left: 2rem; position: relative; }
 .checklist li::before { content: ''; position: absolute; left: 0; top: .35em; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%23f3f6fb' stroke-width='2' fill='none'/%3E%3C/svg%3E") center / 80% no-repeat; }
-.checklist h3 { font-size: 1rem; font-weight: 550; margin: 0; color: var(--ink); }
+.checklist-strong li { font-size: 1rem; font-weight: 550; line-height: 1.18; letter-spacing: -0.01em; }
 
 .features { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
 .features > div { background: var(--paper); padding: 1.8rem; }
@@ -172,7 +181,7 @@ ul { padding-left: 1.2em; }
 .logo-wall img { height: 56px; width: auto; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: .8; transition: filter .2s, opacity .2s; }
 .logo-wall li:hover img { filter: none; opacity: 1; }
 
-.media-frame { border-radius: var(--radius); overflow: hidden; background: var(--navy-deep); }
+.media-frame { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--navy-deep); }
 .media-frame video, .media-frame img { width: 100%; }
 .soop-logo { max-width: 180px; height: auto; }
 

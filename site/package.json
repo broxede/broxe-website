@@ -5,7 +5,7 @@
   "scripts": {
     "sync-assets": "node scripts/sync-assets.mjs",
     "dev": "npm run sync-assets && astro dev",
-    "build": "npm run sync-assets && astro build",
+    "build": "npm run sync-assets && astro build && node scripts/prune-unused.mjs",
     "preview": "astro preview"
   },
   "dependencies": {

@@ -4,6 +4,7 @@ import Hero from './Hero.astro';
 import Pic from './Pic.astro';
 import Cta from './Cta.astro';
 import Steps from './Steps.astro';
+import VideoToggle from './VideoToggle.astro';
 import { img, url, CONTACT } from '../lib/site';
 
 interface Group { eyebrow: string; title: string; items: string[] }
@@ -38,7 +39,7 @@ const { t } = Astro.props;
       {t.groups.map((g) => (
         <article class="card">
           <h2 class="head-tile"><span class="head-label">{g.eyebrow}</span> {g.title}</h2>
-          <ul class="checklist">{g.items.map((i) => <li><h3>{i}</h3></li>)}</ul>
+          <ul class="checklist checklist-strong">{g.items.map((i) => <li>{i}</li>)}</ul>
         </article>
       ))}
       <article class="card card-sea">
@@ -64,6 +65,7 @@ const { t } = Astro.props;
     </div>
     <div class="media-frame">
       <video autoplay muted loop playsinline preload="metadata" src={url('/videos/munin-2-0-pro.mp4')} poster={url('/posters/munin-2-0-pro.jpg')} aria-hidden="true"></video>
+      <VideoToggle />
     </div>
   </div>
 </section>

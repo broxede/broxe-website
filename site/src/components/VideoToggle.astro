@@ -1,0 +1,10 @@
+---
+// Knopf zum Anhalten und Fortsetzen eines automatisch laufenden Videos.
+// Bewegte Inhalte, die länger als fünf Sekunden laufen, sollen sich anhalten lassen (WCAG 2.2.2).
+// Der Knopf steuert das Video im selben Elternelement. Das Skript in layouts/Base.astro verbindet
+// beide, setzt die Beschriftung (DE/EN) und blendet den Knopf erst dann ein. Ohne Skript bleibt er verborgen.
+---
+<button class="video-toggle" type="button" data-video-toggle hidden>
+  <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" /></svg>
+  <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5v11l9-5.5z" /></svg>
+</button>

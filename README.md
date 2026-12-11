@@ -3,6 +3,8 @@
 Gesichert am **08.12.2026** als Grundlage für den Neubau.
 Quelle: https://broxe.de (Nuxt-Seite, Inhalte aus dem Prismic-Repository `broxe-marine`).
 
+Die interne Planung (offene Punkte, Textvorschläge, Livegang, Entwürfe der Rechtstexte) liegt im privaten Repo `broxede/broxe-website-intern`.
+
 ## Inhalt
 
 - `content/` – Inhalt (`<main>`) jeder Seite als Markdown mit YAML-Frontmatter (url, title, description).

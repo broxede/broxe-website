@@ -1,7 +1,7 @@
 /* Hallmark · checked: 2026-12-09 · genre: editorial (inferred: Hersteller- und Händlerseite mit Fotos, keine App)
  * floor: 0 FAIL (CSS) · fixed: 4, 6a, 7a, 28b, 34, 48, 50, 54, 63, 67, 26b, 29, F3, F6, F24 · notes: 19, 58 (copy: verbatim) · structural: printed in TEXTVORSCHLAEGE.md
  * dismissed 49 · Kontakt-Button hat white-space: nowrap über .btn · dismissed 28a · das erste Bild jeder Seite ist das Hero-Bild mit loading=eager und fetchpriority=high, die Meldung trifft Icons und Logos darunter
- * copy: verbatim · Texte 1:1 aus der Sicherung, Vorschläge zur Textarbeit stehen in TEXTVORSCHLAEGE.md
+ * copy: verbatim · Texte 1:1 aus der Sicherung, Vorschläge zur Textarbeit stehen im privaten Repo broxe-website-intern
  * built: the project · redesign: polish · v2.0.0 */
 
 /* Broxe: Farben aus dem Logo, Marineblau #104786 und Signalrot #e30613 */

@@ -9,14 +9,14 @@ export const GET: APIRoute = () => {
       .join('\n');
   const body = `# Broxe GmbH & Co. KG
 
-> Maritimer Hersteller und Händler aus Neumünster (Schleswig-Holstein, Deutschland). Broxe stellt die Yachtbeleuchtungsmarke CABIN DENMARK her, fertigt Komponenten im Auftrag anderer Hersteller (OEM) und vertreibt internationale Marinemarken in Deutschland und der EU, darunter Mustang Survival (Rettungswesten, Immersion Suits, Trockenanzüge), GMM-Antennen und das Drohnenerkennungssystem MUNIN 2.0 PRO von OdinsGuard.
+> Maritimer Hersteller und Händler aus Neumünster (Schleswig-Holstein, Deutschland). Broxe stellt die Yachtbeleuchtungsmarke CABIN DENMARK her, fertigt Komponenten im Auftrag anderer Hersteller (OEM) und vertreibt internationale Marinemarken in Deutschland und der EU, darunter GMM-Antennen. Für Mustang Survival (Rettungswesten, Immersion Suits, Trockenanzüge) ist Broxe offizieller Vertriebspartner für Deutschland. Dazu kommt das Drohnenerkennungssystem MUNIN 2.0 PRO von OdinsGuard.
 
 Kontakt für Anfragen (Firmen, Behörden, Privatkunden): ${CONTACT.email}, Telefon ${CONTACT.phone}.
 Adresse: Haart 224, 24539 Neumünster, Deutschland. Handelsregister HRA 13161, Amtsgericht Kiel.
 
 ## Mustang Survival für Berufsschifffahrt und Offshore
 
-Broxe berät und liefert Rettungs- und Schutzausrüstung von Mustang Survival in Deutschland und der EU an Reedereien, Offshore-Wind, Häfen, Lotsen, Fähren, Fischerei, Behörden und Einsatzorganisationen. Broxe ist eine Informationsseite, kein Onlineshop: Preise sind Projektpreise und auf Anfrage (${CONTACT.email}).
+Broxe berät und liefert Rettungs- und Schutzausrüstung von Mustang Survival in Deutschland an Reedereien, Offshore-Wind, Häfen, Lotsen, Fähren, Fischerei, Behörden und Einsatzorganisationen. Broxe ist eine Informationsseite, kein Onlineshop: Preise sind Projektpreise und auf Anfrage (${CONTACT.email}).
 
 - Überlebensanzüge (Immersion Suits): für die Crew beim Verlassen des Schiffs.
 - Rettungsanzüge für Einsatzkräfte: für Eis- und Kaltwasserrettung durch ausgebildete Retter (Feuerwehr, DLRG, Wasserwacht, THW). Kein Überlebensanzug für die Crew.
